@@ -15,11 +15,13 @@ This skill teaches the agent how to run, modify, verify, and leverage the Univer
 Always verify the platform health before running other actions:
 `python3 cli/vibe_skills.py doctor`
 
-### 1. Searching and Inspecting Skills
+### 1. Searching, Inspecting, and Detecting Skills
 - Search for a capability:
   `python3 cli/vibe_skills.py search <query>`
 - Inspect skill metadata:
   `python3 cli/vibe_skills.py inspect <skill_name>`
+- Auto-detect active skills in a project:
+  `python3 cli/vibe_skills.py detect --target <path_to_project>`
 
 ### 2. Security Scanning and Sandbox Execution
 - Run security scanning:

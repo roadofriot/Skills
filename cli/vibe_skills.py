@@ -284,10 +284,26 @@ def cmd_approve(args):
     return 0
 
 
+def cmd_detect(args):
+    try:
+        from cli import auto_detect
+    except ImportError:
+        import auto_detect
+    
+    target_dir = args.target if getattr(args, "target", None) else "."
+    registry_path = REGISTRY / "skills.json"
+    auto_detect.main(target_dir, str(registry_path))
+    return 0
+
+
 def build_parser():
     p = argparse.ArgumentParser(prog="vibe-skills",
                                 description="Universal Vibe Coding Skill Platform CLI")
     sub = p.add_subparsers(dest="cmd", required=True)
+
+    sp = sub.add_parser("detect", help="Auto-detect active skills for the workspace project")
+    sp.add_argument("--target", default=".", help="Target project directory to analyze")
+    sp.set_defaults(func=cmd_detect)
 
     sub.add_parser("doctor", help="Verify platform health").set_defaults(func=cmd_doctor)
 

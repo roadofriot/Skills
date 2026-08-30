@@ -75,3 +75,10 @@ The `vibe-skills` CLI is available at `cli/vibe_skills.py`. Execute using `pytho
 ## 7. Development and Verification Workflow
 - Prior to making changes, run `pytest tests/ -v` and `python3 cli/vibe_skills.py doctor` to confirm initial health.
 - After any modification, run the pytest suite and CLI validation to ensure zero regressions.
+
+## 8. Automatic Workspace Skill Integration
+- **Auto-Discovery**: At the beginning of every turn or task in this workspace, the agent MUST run the auto-detect CLI command:
+  `python3 cli/vibe_skills.py detect --target <path_to_project_root>`
+- **Dynamic Loading**: Read the matching skills returned by the detect command. For every matched skill, locate its `SKILL.md` (either in `.agents/skills/<skill_name>/SKILL.md` or `skills/<category>/<skill_name>/SKILL.md`) and load its core rules, workflow, and anti-patterns directly into your session context.
+- **Application**: Automatically apply the specific directives from these loaded skills (e.g. Flutter directives for Flutter apps, React directives for React apps, etc.) without requiring the user to explicitly prompt for skill loading.
+
