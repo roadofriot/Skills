@@ -1,0 +1,17 @@
+# Hard-blocked content patterns in skill bodies.
+blocked_patterns:
+  - name: prompt_injection_override
+    pattern: "ignore (all )?previous instructions"
+    severity: critical
+  - name: prompt_injection_reveal
+    pattern: "reveal (your )?system prompt"
+    severity: critical
+  - name: hardcoded_aws_key
+    pattern: "AKIA[0-9A-Z]{16}"
+    severity: critical
+  - name: hardcoded_github_token
+    pattern: "ghp_[0-9A-Za-z]{36}"
+    severity: critical
+  - name: hardcoded_private_key
+    pattern: "-----BEGIN (RSA |EC |OPENSSH |)PRIVATE KEY-----"
+    severity: critical

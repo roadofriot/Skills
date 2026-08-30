@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: openai
+display_name: "OpenAI"
+license_posture: reference-and-metadata
+default_source_priority: 1
+endpoints:
+  docs: "https://platform.openai.com/docs"
+  github: "https://github.com/openai"
+parsers:
+  skill_format: prompt-file
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

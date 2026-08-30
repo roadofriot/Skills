@@ -1,0 +1,20 @@
+# Source discovery rules for Supabase.
+repositories:
+  - url: https://github.com/supabase
+    branch: main
+    paths:
+      - 'skills/*'
+      - 'docs/agent-skills/*'
+    trusted: true
+documentation:
+  - url: https://supabase.com/docs
+    crawl_depth: 2
+    trusted: true
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "supabase-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

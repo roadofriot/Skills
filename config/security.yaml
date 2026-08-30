@@ -1,0 +1,30 @@
+# Security configuration template. Copy to security.yaml and edit.
+# Secrets must NEVER be stored here.
+
+sandbox:
+  backend: docker            # docker | bubblewrap | subprocess
+  image: vibe-sandbox
+  filesystem_write: /tmp/sandbox/<skill>/
+  network_access: denied
+  env_whitelist: [PATH, HOME]
+  cpu_limit: 1
+  memory_limit_mb: 512
+  timeout_seconds: 60
+
+scanner:
+  malware: true
+  prompt_injection: true
+  dangerous_commands: true
+  secret_detection: true
+  dependency_scan: true
+  license_scan: true
+  script_analysis: true
+  skill_spector_integration: false   # opt-in
+
+quarantine:
+  on_failure: true
+  path: security/quarantine/
+
+publishing:
+  require_scan: true
+  require_sandbox_for_scripts: true

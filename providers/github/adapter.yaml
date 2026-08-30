@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: github
+display_name: "GitHub"
+license_posture: per-repo
+default_source_priority: 1
+endpoints:
+  docs: "https://docs.github.com"
+  github: "https://github.com/github"
+parsers:
+  skill_format: various
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

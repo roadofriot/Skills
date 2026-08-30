@@ -1,0 +1,53 @@
+{
+  "name": "system-design",
+  "version": "1.0.0",
+  "description": "Design individual systems or subsystems with clear interfaces, failure modes, and scaling characteristics.",
+  "category": "core",
+  "domain": "architecture",
+  "tags": [
+    "system-design",
+    "interfaces",
+    "scaling"
+  ],
+  "triggers": [
+    "design the system",
+    "subsystem design",
+    "interface design"
+  ],
+  "capabilities": [
+    "system.design",
+    "interface.define"
+  ],
+  "dependencies": [
+    "core.architecture"
+  ],
+  "required_tools": [
+    "file-read",
+    "file-write"
+  ],
+  "supported_models": [
+    "any"
+  ],
+  "supported_agents": [
+    "architect"
+  ],
+  "sources": [],
+  "provenance": {
+    "original_source": "authored",
+    "original_version": "1.0.0",
+    "original_license": "MIT",
+    "upstream_commit": null,
+    "import_date": "2026-08-26T00:41:26Z",
+    "normalization_version": "1.0.0",
+    "fusion_history": [],
+    "security_scan": null,
+    "benchmark_history": []
+  },
+  "license": "MIT",
+  "security_status": "scanned",
+  "quality_score": null,
+  "confidence_score": null,
+  "last_verified": "2026-08-26T00:41:26Z",
+  "last_updated": "2026-08-26T00:41:26Z",
+  "status": "published"
+}

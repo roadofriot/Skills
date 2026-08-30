@@ -1,0 +1,38 @@
+# Skill configuration template. Copy to skills.yaml and edit.
+
+skills:
+  progressive_disclosure:
+    level_1: metadata
+    level_2: skill_md
+    level_3: [references, scripts, examples]
+  default_load_level: 1
+  lazy_load: true
+  cache_metadata: true
+
+duplicate_detection:
+  enabled: true
+  methods:
+    - exact_name
+    - normalized_name
+    - semantic_similarity
+    - capability_similarity
+    - trigger_similarity
+    - content_similarity
+    - dependency_similarity
+  semantic_threshold: 0.85
+  capability_threshold: 0.90
+
+fusion:
+  authority_ranking:
+    - official-documentation
+    - official-implementation
+    - verified-skill
+    - current-stable-best-practice
+    - trusted-community
+  record_conflicts: true
+  never_concatenate: true
+
+publication:
+  min_quality_score: 60
+  require_tests_pass: true
+  require_security_status: [scanned, trusted]

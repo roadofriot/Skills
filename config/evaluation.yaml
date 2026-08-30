@@ -1,0 +1,45 @@
+# Evaluation configuration template. Copy to evaluation.yaml and edit.
+
+quality_scoring:
+  dimensions:
+    correctness: 20
+    completeness: 15
+    practicality: 15
+    official_authority: 10
+    recency: 10
+    security: 10
+    test_coverage: 10
+    documentation: 5
+    compatibility: 5
+  grades:
+    S_plus: [95, 100]
+    S: [90, 94]
+    A: [80, 89]
+    B: [70, 79]
+    C: [60, 69]
+    quarantine: [0, 59]
+  never_hardcode: true
+  retain_history: true
+
+benchmarks:
+  cadence:
+    on_import: full
+    on_update: regression
+    on_fusion: ab_test
+    scheduled: weekly
+  metrics:
+    - task_success_rate
+    - code_correctness
+    - test_pass_rate
+    - regression_rate
+    - security_violations
+    - tool_success_rate
+    - token_usage
+    - latency
+    - human_approval
+    - hallucination_rate
+
+ab_testing:
+  promote_if_better_or_equal: true
+  promote_if_additional_value_without_regression: true
+  never_auto_publish_regression: true

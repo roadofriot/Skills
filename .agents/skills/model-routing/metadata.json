@@ -1,0 +1,50 @@
+{
+  "name": "model-routing",
+  "version": "1.0.0",
+  "description": "Route tasks across multiple models based on capability and cost.",
+  "category": "ai",
+  "domain": "ai",
+  "tags": [
+    "routing",
+    "models"
+  ],
+  "triggers": [
+    "route to model",
+    "model router"
+  ],
+  "capabilities": [
+    "model.route"
+  ],
+  "dependencies": [
+    "ai.model-selection"
+  ],
+  "required_tools": [
+    "file-read",
+    "file-write"
+  ],
+  "supported_models": [
+    "any"
+  ],
+  "supported_agents": [
+    "planner"
+  ],
+  "sources": [],
+  "provenance": {
+    "original_source": "authored",
+    "original_version": "1.0.0",
+    "original_license": "MIT",
+    "upstream_commit": null,
+    "import_date": "2026-08-26T00:42:38Z",
+    "normalization_version": "1.0.0",
+    "fusion_history": [],
+    "security_scan": null,
+    "benchmark_history": []
+  },
+  "license": "MIT",
+  "security_status": "scanned",
+  "quality_score": null,
+  "confidence_score": null,
+  "last_verified": "2026-08-26T00:42:38Z",
+  "last_updated": "2026-08-26T00:42:38Z",
+  "status": "published"
+}

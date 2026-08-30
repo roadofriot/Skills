@@ -1,0 +1,20 @@
+# Source discovery rules for Hugging Face.
+repositories:
+  - url: https://github.com/huggingface
+    branch: main
+    paths:
+      - 'skills/*'
+      - 'docs/agent-skills/*'
+    trusted: true
+documentation:
+  - url: https://huggingface.co/docs
+    crawl_depth: 2
+    trusted: true
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "huggingface-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

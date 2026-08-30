@@ -1,0 +1,54 @@
+{
+  "name": "e2e-testing",
+  "version": "1.0.0",
+  "description": "Automate full user journeys through the real system.",
+  "category": "core",
+  "domain": "quality",
+  "tags": [
+    "e2e",
+    "user-journey",
+    "automation"
+  ],
+  "triggers": [
+    "e2e tests",
+    "user journey",
+    "end to end"
+  ],
+  "capabilities": [
+    "tests.e2e",
+    "journeys.automate"
+  ],
+  "dependencies": [
+    "core.testing"
+  ],
+  "required_tools": [
+    "file-read",
+    "file-write",
+    "shell"
+  ],
+  "supported_models": [
+    "any"
+  ],
+  "supported_agents": [
+    "tester"
+  ],
+  "sources": [],
+  "provenance": {
+    "original_source": "authored",
+    "original_version": "1.0.0",
+    "original_license": "MIT",
+    "upstream_commit": null,
+    "import_date": "2026-08-26T00:41:26Z",
+    "normalization_version": "1.0.0",
+    "fusion_history": [],
+    "security_scan": null,
+    "benchmark_history": []
+  },
+  "license": "MIT",
+  "security_status": "scanned",
+  "quality_score": null,
+  "confidence_score": null,
+  "last_verified": "2026-08-26T00:41:26Z",
+  "last_updated": "2026-08-26T00:41:26Z",
+  "status": "published"
+}

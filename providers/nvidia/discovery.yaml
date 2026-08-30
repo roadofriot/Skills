@@ -1,0 +1,20 @@
+# Source discovery rules for NVIDIA.
+repositories:
+  - url: https://github.com/NVIDIA
+    branch: main
+    paths:
+      - 'skills/*'
+      - 'docs/agent-skills/*'
+    trusted: true
+documentation:
+  - url: https://developer.nvidia.com
+    crawl_depth: 2
+    trusted: true
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "nvidia-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

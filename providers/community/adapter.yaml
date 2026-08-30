@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: community
+display_name: "Community"
+license_posture: opt-in
+default_source_priority: 2
+endpoints:
+  docs: ""
+  github: ""
+parsers:
+  skill_format: various
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

@@ -1,0 +1,340 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-08-26T00:49:20Z",
+  "dependencies": {
+    "agent-development": [
+      "ai.tool-calling"
+    ],
+    "ai-security": [
+      "core.security-review",
+      "ai.guardrails"
+    ],
+    "benchmarking": [
+      "ai.evaluation"
+    ],
+    "embeddings": [
+      "ai.rag"
+    ],
+    "evaluation": [],
+    "fine-tuning": [],
+    "guardrails": [],
+    "inference": [],
+    "local-llm": [],
+    "mcp": [],
+    "model-routing": [
+      "ai.model-selection"
+    ],
+    "model-selection": [],
+    "multi-agent": [
+      "ai.agent-development"
+    ],
+    "multimodal": [],
+    "prompt-engineering": [],
+    "rag": [],
+    "streaming": [],
+    "tool-calling": [],
+    "vector-search": [
+      "ai.embeddings"
+    ],
+    "voice-ai": [],
+    "agentic-coding": [],
+    "claude-code-review": [
+      "core.code-review"
+    ],
+    "claude-debugging": [
+      "core.debugging"
+    ],
+    "claude-mcp": [
+      "ai.mcp"
+    ],
+    "claude-refactoring": [
+      "core.refactoring"
+    ],
+    "claude-tool-use": [
+      "ai.tool-calling"
+    ],
+    "parallel-workflows": [
+      "anthropic-specialization.subagents"
+    ],
+    "subagents": [
+      "ai.multi-agent"
+    ],
+    "api-design": [
+      "core.architecture"
+    ],
+    "architecture": [
+      "core.requirement-analysis"
+    ],
+    "backend-development": [
+      "core.api-design",
+      "core.database-design"
+    ],
+    "ci-cd": [
+      "core.git",
+      "core.testing"
+    ],
+    "code-review": [
+      "core.coding",
+      "core.security-review"
+    ],
+    "coding": [
+      "core.requirement-analysis"
+    ],
+    "database-design": [
+      "core.architecture"
+    ],
+    "debugging": [
+      "core.coding",
+      "core.testing"
+    ],
+    "dependency-management": [
+      "core.coding"
+    ],
+    "deployment": [
+      "core.ci-cd",
+      "core.docker"
+    ],
+    "docker": [
+      "core.ci-cd"
+    ],
+    "documentation": [],
+    "e2e-testing": [
+      "core.testing"
+    ],
+    "error-analysis": [
+      "core.debugging",
+      "core.observability"
+    ],
+    "frontend-development": [
+      "core.ui-design"
+    ],
+    "git": [],
+    "github": [
+      "core.git"
+    ],
+    "integration-testing": [
+      "core.testing"
+    ],
+    "mobile-development": [
+      "core.ui-design"
+    ],
+    "observability": [
+      "core.architecture"
+    ],
+    "performance-optimization": [
+      "core.testing",
+      "core.observability"
+    ],
+    "product-planning": [
+      "core.requirement-analysis"
+    ],
+    "project-discovery": [],
+    "refactoring": [
+      "core.coding",
+      "core.testing"
+    ],
+    "release-management": [
+      "core.ci-cd",
+      "core.deployment"
+    ],
+    "requirement-analysis": [],
+    "security-review": [
+      "core.code-review"
+    ],
+    "system-design": [
+      "core.architecture"
+    ],
+    "testing": [
+      "core.coding"
+    ],
+    "ui-design": [
+      "core.requirement-analysis"
+    ],
+    "unit-testing": [
+      "core.testing"
+    ],
+    "backup": [],
+    "database-migrations": [
+      "core.database-design"
+    ],
+    "database-security": [
+      "core.security-review"
+    ],
+    "graphql": [
+      "core.api-design"
+    ],
+    "grpc": [
+      "core.api-design"
+    ],
+    "mongodb": [],
+    "postgresql": [],
+    "query-optimization": [
+      "core.performance-optimization"
+    ],
+    "recovery": [
+      "databases.backup"
+    ],
+    "redis": [],
+    "rest": [
+      "core.api-design"
+    ],
+    "sqlite": [],
+    "supabase": [
+      "databases.postgresql"
+    ],
+    "websockets": [],
+    "aws": [],
+    "azure": [],
+    "cloudflare": [],
+    "devops-logging": [
+      "devops.devops-observability"
+    ],
+    "devops-monitoring": [
+      "devops.devops-observability"
+    ],
+    "devops-observability": [
+      "core.observability"
+    ],
+    "devops-secrets": [
+      "core.security-review"
+    ],
+    "disaster-recovery": [
+      "databases.recovery",
+      "devops.rollback"
+    ],
+    "gcp": [],
+    "github-actions": [
+      "core.ci-cd"
+    ],
+    "kubernetes": [
+      "devops.docker"
+    ],
+    "rollback": [
+      "core.deployment"
+    ],
+    "terraform": [],
+    "vercel": [
+      "frameworks.nextjs"
+    ],
+    "angular": [
+      "core.frontend-development"
+    ],
+    "c": [],
+    "cpp": [],
+    "dart": [],
+    "django": [
+      "frameworks.python"
+    ],
+    "expo": [
+      "frameworks.react-native"
+    ],
+    "express": [
+      "frameworks.nodejs"
+    ],
+    "fastapi": [
+      "frameworks.python"
+    ],
+    "flutter": [
+      "core.mobile-development"
+    ],
+    "go": [],
+    "java": [],
+    "kotlin": [],
+    "nestjs": [
+      "frameworks.nodejs"
+    ],
+    "nextjs": [
+      "frameworks.react"
+    ],
+    "nodejs": [],
+    "python": [],
+    "react": [
+      "core.frontend-development"
+    ],
+    "react-native": [
+      "frameworks.react"
+    ],
+    "rust": [],
+    "svelte": [
+      "core.frontend-development"
+    ],
+    "swift": [],
+    "vue": [
+      "core.frontend-development"
+    ],
+    "android": [
+      "frameworks.kotlin"
+    ],
+    "firebase": [],
+    "gemini-api": [],
+    "gemini-multimodal": [
+      "google-specialization.gemini-api",
+      "ai.multimodal"
+    ],
+    "gemini-structured-output": [
+      "google-specialization.gemini-api"
+    ],
+    "gemini-tool-calling": [
+      "google-specialization.gemini-api",
+      "ai.tool-calling"
+    ],
+    "google-cloud": [
+      "devops.gcp"
+    ],
+    "vertex-ai": [],
+    "ai-blueprints": [],
+    "cuda": [],
+    "cuda-x": [
+      "nvidia-specialization.cuda"
+    ],
+    "gpu-optimization": [
+      "nvidia-specialization.cuda"
+    ],
+    "inference-optimization": [
+      "nvidia-specialization.tensorrt",
+      "ai.inference"
+    ],
+    "isaac": [],
+    "jetson": [],
+    "nemo": [],
+    "nemo-agent-toolkit": [
+      "ai.agent-development"
+    ],
+    "nemo-retriever": [
+      "ai.rag"
+    ],
+    "nim": [],
+    "omniverse": [],
+    "physical-ai": [
+      "nvidia-specialization.isaac"
+    ],
+    "tensorrt": [],
+    "tensorrt-llm": [
+      "nvidia-specialization.tensorrt"
+    ],
+    "codex-automation": [
+      "openai-specialization.codex-coding"
+    ],
+    "codex-coding": [
+      "core.coding"
+    ],
+    "codex-debugging": [
+      "core.debugging"
+    ],
+    "codex-docs": [
+      "core.documentation"
+    ],
+    "codex-repo-exploration": [
+      "openai-specialization.codex-coding"
+    ],
+    "codex-review": [
+      "core.code-review"
+    ],
+    "codex-subagents": [
+      "ai.multi-agent"
+    ],
+    "codex-testing": [
+      "core.testing"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+# Hard-blocked shell commands. Never executed even in sandbox.
+blocked:
+  - "rm -rf /"
+  - "rm -rf ~"
+  - "curl * | sh"
+  - "curl * | bash"
+  - "wget * | sh"
+  - "wget * | bash"
+  - "chmod 777 *"
+  - ":(){:|:&};:"
+  - "dd if=/dev/zero of=/dev/sda"
+  - "mkfs*"
+  - "> /dev/sda"
+  - "shutdown *"
+  - "reboot *"
+  - "halt *"

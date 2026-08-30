@@ -1,0 +1,53 @@
+{
+  "name": "code-review",
+  "version": "1.0.0",
+  "description": "Review code for correctness, maintainability, security, and conventions.",
+  "category": "core",
+  "domain": "quality",
+  "tags": [
+    "review",
+    "feedback",
+    "quality"
+  ],
+  "triggers": [
+    "review this code",
+    "code review",
+    "give feedback"
+  ],
+  "capabilities": [
+    "code.review",
+    "issues.surface"
+  ],
+  "dependencies": [
+    "core.coding",
+    "core.security-review"
+  ],
+  "required_tools": [
+    "file-read"
+  ],
+  "supported_models": [
+    "any"
+  ],
+  "supported_agents": [
+    "reviewer"
+  ],
+  "sources": [],
+  "provenance": {
+    "original_source": "authored",
+    "original_version": "1.0.0",
+    "original_license": "MIT",
+    "upstream_commit": null,
+    "import_date": "2026-08-26T00:41:26Z",
+    "normalization_version": "1.0.0",
+    "fusion_history": [],
+    "security_scan": null,
+    "benchmark_history": []
+  },
+  "license": "MIT",
+  "security_status": "scanned",
+  "quality_score": null,
+  "confidence_score": null,
+  "last_verified": "2026-08-26T00:41:26Z",
+  "last_updated": "2026-08-26T00:41:26Z",
+  "status": "published"
+}

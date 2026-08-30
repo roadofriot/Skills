@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: nvidia
+display_name: "NVIDIA"
+license_posture: reference-and-metadata
+default_source_priority: 1
+endpoints:
+  docs: "https://developer.nvidia.com"
+  github: "https://github.com/NVIDIA"
+parsers:
+  skill_format: nemo-skill
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

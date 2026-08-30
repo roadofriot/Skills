@@ -1,0 +1,706 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-08-26T00:49:20Z",
+  "security": {
+    "agent-development": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "ai-security": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "benchmarking": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "embeddings": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "evaluation": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "fine-tuning": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "guardrails": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "inference": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "local-llm": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "mcp": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "model-routing": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "model-selection": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "multi-agent": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "multimodal": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "prompt-engineering": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "rag": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "streaming": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "tool-calling": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "vector-search": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "voice-ai": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "agentic-coding": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "claude-code-review": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "claude-debugging": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "claude-mcp": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "claude-refactoring": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "claude-tool-use": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "parallel-workflows": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "subagents": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "api-design": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "architecture": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "backend-development": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "ci-cd": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "code-review": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "coding": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "database-design": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "debugging": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "dependency-management": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "deployment": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "docker": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "documentation": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "e2e-testing": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "error-analysis": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "frontend-development": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "git": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "github": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "integration-testing": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "mobile-development": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "observability": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "performance-optimization": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "product-planning": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "project-discovery": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "refactoring": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "release-management": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "requirement-analysis": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "security-review": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "system-design": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "testing": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "ui-design": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "unit-testing": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "backup": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "database-migrations": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "database-security": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "graphql": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "grpc": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "mongodb": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "postgresql": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "query-optimization": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "recovery": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "redis": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "rest": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "sqlite": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "supabase": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "websockets": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "aws": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "azure": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "cloudflare": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "devops-logging": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "devops-monitoring": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "devops-observability": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "devops-secrets": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "disaster-recovery": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "gcp": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "github-actions": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "kubernetes": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "rollback": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "terraform": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "vercel": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "angular": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "c": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "cpp": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "dart": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "django": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "expo": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "express": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "fastapi": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "flutter": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "go": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "java": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "kotlin": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "nestjs": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "nextjs": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "nodejs": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "python": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "react": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "react-native": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "rust": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "svelte": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "swift": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "vue": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "android": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "firebase": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "gemini-api": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "gemini-multimodal": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "gemini-structured-output": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "gemini-tool-calling": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "google-cloud": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "vertex-ai": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "ai-blueprints": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "cuda": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "cuda-x": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "gpu-optimization": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "inference-optimization": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "isaac": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "jetson": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "nemo": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "nemo-agent-toolkit": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "nemo-retriever": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "nim": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "omniverse": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "physical-ai": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "tensorrt": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "tensorrt-llm": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "codex-automation": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "codex-coding": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "codex-debugging": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "codex-docs": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "codex-repo-exploration": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "codex-review": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "codex-subagents": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    },
+    "codex-testing": {
+      "security_status": "scanned",
+      "license": "MIT",
+      "last_verified": "2026-08-26T00:49:20Z"
+    }
+  }
+}

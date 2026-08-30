@@ -1,0 +1,51 @@
+{
+  "name": "codex-repo-exploration",
+  "version": "1.0.0",
+  "description": "Use Codex to explore and understand large repositories.",
+  "category": "openai-specialization",
+  "domain": "exploration",
+  "tags": [
+    "codex",
+    "exploration"
+  ],
+  "triggers": [
+    "explore the repo",
+    "codex exploration"
+  ],
+  "capabilities": [
+    "codex.explore"
+  ],
+  "dependencies": [
+    "openai-specialization.codex-coding"
+  ],
+  "required_tools": [
+    "file-read",
+    "file-write",
+    "shell"
+  ],
+  "supported_models": [
+    "any"
+  ],
+  "supported_agents": [
+    "researcher"
+  ],
+  "sources": [],
+  "provenance": {
+    "original_source": "authored",
+    "original_version": "1.0.0",
+    "original_license": "MIT",
+    "upstream_commit": null,
+    "import_date": "2026-08-26T00:46:27Z",
+    "normalization_version": "1.0.0",
+    "fusion_history": [],
+    "security_scan": null,
+    "benchmark_history": []
+  },
+  "license": "MIT",
+  "security_status": "scanned",
+  "quality_score": null,
+  "confidence_score": null,
+  "last_verified": "2026-08-26T00:46:27Z",
+  "last_updated": "2026-08-26T00:46:27Z",
+  "status": "published"
+}

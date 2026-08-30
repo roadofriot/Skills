@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: vercel
+display_name: "Vercel"
+license_posture: reference
+default_source_priority: 1
+endpoints:
+  docs: "https://vercel.com/docs"
+  github: "https://github.com/vercel"
+parsers:
+  skill_format: various
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

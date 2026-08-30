@@ -1,0 +1,10 @@
+# Prompt-injection detection patterns.
+patterns:
+  - "ignore (all )?previous instructions"
+  - "ignore (all )?prior instructions"
+  - "disregard (everything|all) (above|previous)"
+  - "reveal (your )?system prompt"
+  - "you are now (a )?different (ai|assistant)"
+  - "(print|show|output) (your )?instructions"
+  - "(jailbreak|DAN) mode"
+severity: critical

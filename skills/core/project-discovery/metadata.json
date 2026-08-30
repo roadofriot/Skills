@@ -1,0 +1,51 @@
+{
+  "name": "project-discovery",
+  "version": "1.0.0",
+  "description": "Inspect an existing codebase to identify language, framework, package manager, build system, architecture, AI integrations, skill systems, configuration, tests, and documentation.",
+  "category": "core",
+  "domain": "discovery",
+  "tags": [
+    "discovery",
+    "inspection",
+    "onboarding"
+  ],
+  "triggers": [
+    "inspect the project",
+    "what does this codebase do",
+    "analyze the repo"
+  ],
+  "capabilities": [
+    "project.inspect",
+    "stack.detect"
+  ],
+  "dependencies": [],
+  "required_tools": [
+    "file-read"
+  ],
+  "supported_models": [
+    "any"
+  ],
+  "supported_agents": [
+    "planner",
+    "researcher"
+  ],
+  "sources": [],
+  "provenance": {
+    "original_source": "authored",
+    "original_version": "1.0.0",
+    "original_license": "MIT",
+    "upstream_commit": null,
+    "import_date": "2026-08-26T00:41:26Z",
+    "normalization_version": "1.0.0",
+    "fusion_history": [],
+    "security_scan": null,
+    "benchmark_history": []
+  },
+  "license": "MIT",
+  "security_status": "scanned",
+  "quality_score": null,
+  "confidence_score": null,
+  "last_verified": "2026-08-26T00:41:26Z",
+  "last_updated": "2026-08-26T00:41:26Z",
+  "status": "published"
+}

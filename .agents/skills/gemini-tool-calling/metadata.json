@@ -1,0 +1,52 @@
+{
+  "name": "gemini-tool-calling",
+  "version": "1.0.0",
+  "description": "Use Gemini's function calling for agents.",
+  "category": "google-specialization",
+  "domain": "tools",
+  "tags": [
+    "gemini",
+    "tools"
+  ],
+  "triggers": [
+    "gemini tool calling",
+    "gemini function calling"
+  ],
+  "capabilities": [
+    "gemini.tools"
+  ],
+  "dependencies": [
+    "google-specialization.gemini-api",
+    "ai.tool-calling"
+  ],
+  "required_tools": [
+    "file-read",
+    "file-write",
+    "shell"
+  ],
+  "supported_models": [
+    "any"
+  ],
+  "supported_agents": [
+    "coder"
+  ],
+  "sources": [],
+  "provenance": {
+    "original_source": "authored",
+    "original_version": "1.0.0",
+    "original_license": "MIT",
+    "upstream_commit": null,
+    "import_date": "2026-08-26T00:46:27Z",
+    "normalization_version": "1.0.0",
+    "fusion_history": [],
+    "security_scan": null,
+    "benchmark_history": []
+  },
+  "license": "MIT",
+  "security_status": "scanned",
+  "quality_score": null,
+  "confidence_score": null,
+  "last_verified": "2026-08-26T00:46:27Z",
+  "last_updated": "2026-08-26T00:46:27Z",
+  "status": "published"
+}

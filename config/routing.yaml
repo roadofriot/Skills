@@ -1,0 +1,32 @@
+# Routing configuration template. Copy to routing.yaml and edit.
+
+skill_router:
+  select_by: [trigger, capability, tag, domain]
+  expand_dependencies: true
+  detect_circular_dependencies: true
+  max_skills_per_task: 20
+
+model_router:
+  independent_from_skill_router: true
+  capability_filter: true
+  cost_ceiling_usd_per_task: 1.00
+  fallback_to_local: true
+
+agent_orchestrator:
+  agents:
+    - planner
+    - researcher
+    - coder
+    - reviewer
+    - tester
+    - debugger
+    - security
+    - docs
+    - deployment
+  spawn_only_when_needed: true
+  max_parallel_agents: 4
+
+context_builder:
+  max_tokens: 100000
+  prefer_level_1: true
+  summarize_history: true

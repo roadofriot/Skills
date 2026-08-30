@@ -1,0 +1,57 @@
+# Model configuration template. Copy to models.yaml and edit.
+# API keys must NEVER be stored here. Use .env or OS secret storage.
+
+models:
+  - id: claude-sonnet-4
+    provider: anthropic
+    capabilities: [coding, reasoning, tool-calling, vision, structured-output]
+    context_window: 200000
+    env_key: ANTHROPIC_API_KEY
+    weights:
+      coding_quality: 20
+      reasoning: 15
+      context: 10
+      latency: 10
+      cost: 10
+      availability: 10
+      tool_support: 10
+      vision: 5
+      structured_output: 5
+      local_offline: 0
+    enabled: true
+
+  - id: gpt-5-codex
+    provider: openai
+    capabilities: [coding, reasoning, tool-calling, structured-output]
+    context_window: 128000
+    env_key: OPENAI_API_KEY
+    enabled: true
+
+  - id: gemini-2.5-pro
+    provider: google
+    capabilities: [coding, reasoning, tool-calling, vision, structured-output]
+    context_window: 1000000
+    env_key: GOOGLE_API_KEY
+    enabled: true
+
+  - id: llama-3.3-70b
+    provider: ollama
+    capabilities: [coding, reasoning]
+    context_window: 32000
+    local: true
+    enabled: true
+
+ranking:
+  weights:
+    coding_quality: 20
+    reasoning: 15
+    context: 10
+    latency: 10
+    cost: 10
+    availability: 10
+    tool_support: 10
+    vision: 5
+    structured_output: 5
+    local_offline: 5
+  cost_ceiling_usd_per_task: 1.00
+  prefer_streaming: true

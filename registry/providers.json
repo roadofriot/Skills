@@ -1,0 +1,125 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-08-26T00:49:20Z",
+  "providers": [
+    {
+      "name": "anthropic",
+      "display_name": "Anthropic",
+      "adapter_path": "providers/anthropic/",
+      "license_posture": "reference-and-metadata",
+      "status": "active"
+    },
+    {
+      "name": "openai",
+      "display_name": "OpenAI",
+      "adapter_path": "providers/openai/",
+      "license_posture": "reference-and-metadata",
+      "status": "active"
+    },
+    {
+      "name": "nvidia",
+      "display_name": "NVIDIA",
+      "adapter_path": "providers/nvidia/",
+      "license_posture": "reference-and-metadata",
+      "status": "active"
+    },
+    {
+      "name": "google",
+      "display_name": "Google",
+      "adapter_path": "providers/google/",
+      "license_posture": "reference-and-metadata",
+      "status": "active"
+    },
+    {
+      "name": "github",
+      "display_name": "GitHub",
+      "adapter_path": "providers/github/",
+      "license_posture": "per-repo",
+      "status": "active"
+    },
+    {
+      "name": "microsoft",
+      "display_name": "Microsoft",
+      "adapter_path": "providers/microsoft/",
+      "license_posture": "reference",
+      "status": "active"
+    },
+    {
+      "name": "aws",
+      "display_name": "AWS",
+      "adapter_path": "providers/aws/",
+      "license_posture": "reference",
+      "status": "active"
+    },
+    {
+      "name": "azure",
+      "display_name": "Azure",
+      "adapter_path": "providers/azure/",
+      "license_posture": "reference",
+      "status": "active"
+    },
+    {
+      "name": "vercel",
+      "display_name": "Vercel",
+      "adapter_path": "providers/vercel/",
+      "license_posture": "reference",
+      "status": "active"
+    },
+    {
+      "name": "cloudflare",
+      "display_name": "Cloudflare",
+      "adapter_path": "providers/cloudflare/",
+      "license_posture": "reference",
+      "status": "active"
+    },
+    {
+      "name": "supabase",
+      "display_name": "Supabase",
+      "adapter_path": "providers/supabase/",
+      "license_posture": "reference",
+      "status": "active"
+    },
+    {
+      "name": "docker",
+      "display_name": "Docker",
+      "adapter_path": "providers/docker/",
+      "license_posture": "reference",
+      "status": "active"
+    },
+    {
+      "name": "kubernetes",
+      "display_name": "Kubernetes",
+      "adapter_path": "providers/kubernetes/",
+      "license_posture": "reference",
+      "status": "active"
+    },
+    {
+      "name": "terraform",
+      "display_name": "Terraform",
+      "adapter_path": "providers/terraform/",
+      "license_posture": "reference",
+      "status": "active"
+    },
+    {
+      "name": "huggingface",
+      "display_name": "Hugging Face",
+      "adapter_path": "providers/huggingface/",
+      "license_posture": "per-repo",
+      "status": "active"
+    },
+    {
+      "name": "ollama",
+      "display_name": "Ollama",
+      "adapter_path": "providers/ollama/",
+      "license_posture": "reference",
+      "status": "active"
+    },
+    {
+      "name": "community",
+      "display_name": "Community",
+      "adapter_path": "providers/community/",
+      "license_posture": "opt-in",
+      "status": "active"
+    }
+  ]
+}

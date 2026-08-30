@@ -1,0 +1,14 @@
+# Static analysis rules for scripts.
+rules:
+  - id: no-network-in-scripts
+    description: Scripts must not make network calls
+    severity: high
+  - id: no-fs-write-outside-sandbox
+    description: Scripts must not write outside /tmp/sandbox/
+    severity: high
+  - id: no-process-spawn
+    description: Scripts must not spawn arbitrary processes
+    severity: high
+  - id: no-env-secret-access
+    description: Scripts must not read secret env vars
+    severity: critical

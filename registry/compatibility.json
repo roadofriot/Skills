@@ -1,0 +1,1137 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-08-26T00:49:20Z",
+  "compatibility": {
+    "agent-development": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "ai-security": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "security"
+      ]
+    },
+    "benchmarking": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "tester"
+      ]
+    },
+    "embeddings": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "evaluation": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "tester"
+      ]
+    },
+    "fine-tuning": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "guardrails": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "security"
+      ]
+    },
+    "inference": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "local-llm": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "mcp": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "model-routing": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "planner"
+      ]
+    },
+    "model-selection": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "planner"
+      ]
+    },
+    "multi-agent": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "multimodal": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "prompt-engineering": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "rag": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "streaming": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "tool-calling": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "vector-search": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "voice-ai": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "agentic-coding": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "claude-code-review": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "reviewer"
+      ]
+    },
+    "claude-debugging": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "debugger"
+      ]
+    },
+    "claude-mcp": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "claude-refactoring": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "claude-tool-use": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "parallel-workflows": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "planner"
+      ]
+    },
+    "subagents": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "planner"
+      ]
+    },
+    "api-design": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "architect"
+      ]
+    },
+    "architecture": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "planner",
+        "architect"
+      ]
+    },
+    "backend-development": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "ci-cd": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder",
+        "deployment"
+      ]
+    },
+    "code-review": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "reviewer"
+      ]
+    },
+    "coding": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "database-design": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "architect"
+      ]
+    },
+    "debugging": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "debugger"
+      ]
+    },
+    "dependency-management": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder",
+        "security"
+      ]
+    },
+    "deployment": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "docker": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder",
+        "deployment"
+      ]
+    },
+    "documentation": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "docs"
+      ]
+    },
+    "e2e-testing": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "tester"
+      ]
+    },
+    "error-analysis": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "debugger"
+      ]
+    },
+    "frontend-development": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "git": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "github": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder",
+        "reviewer"
+      ]
+    },
+    "integration-testing": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "tester"
+      ]
+    },
+    "mobile-development": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "observability": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder",
+        "deployment"
+      ]
+    },
+    "performance-optimization": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "product-planning": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "planner"
+      ]
+    },
+    "project-discovery": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "planner",
+        "researcher"
+      ]
+    },
+    "refactoring": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder",
+        "reviewer"
+      ]
+    },
+    "release-management": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "requirement-analysis": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "planner"
+      ]
+    },
+    "security-review": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "security"
+      ]
+    },
+    "system-design": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "architect"
+      ]
+    },
+    "testing": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "tester"
+      ]
+    },
+    "ui-design": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "planner",
+        "coder"
+      ]
+    },
+    "unit-testing": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "tester"
+      ]
+    },
+    "backup": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "database-migrations": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "database-security": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "security"
+      ]
+    },
+    "graphql": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "grpc": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "mongodb": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "postgresql": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "query-optimization": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "recovery": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "redis": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "rest": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "sqlite": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "supabase": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "websockets": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "aws": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "azure": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "cloudflare": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder",
+        "deployment"
+      ]
+    },
+    "devops-logging": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "devops-monitoring": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "devops-observability": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "devops-secrets": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "security"
+      ]
+    },
+    "disaster-recovery": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "gcp": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "github-actions": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder",
+        "deployment"
+      ]
+    },
+    "kubernetes": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "rollback": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "terraform": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "vercel": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "angular": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "c": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "cpp": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "dart": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "django": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "expo": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "express": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "fastapi": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "flutter": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "go": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "java": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "kotlin": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "nestjs": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "nextjs": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "nodejs": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "python": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "react": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "react-native": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "rust": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "svelte": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "swift": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "vue": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "android": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "firebase": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "gemini-api": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "gemini-multimodal": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "gemini-structured-output": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "gemini-tool-calling": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "google-cloud": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "vertex-ai": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "ai-blueprints": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "cuda": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "cuda-x": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "gpu-optimization": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "inference-optimization": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "isaac": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "jetson": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "nemo": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "nemo-agent-toolkit": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "nemo-retriever": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "nim": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "deployment"
+      ]
+    },
+    "omniverse": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "physical-ai": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "tensorrt": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "tensorrt-llm": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "codex-automation": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "codex-coding": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "coder"
+      ]
+    },
+    "codex-debugging": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "debugger"
+      ]
+    },
+    "codex-docs": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "docs"
+      ]
+    },
+    "codex-repo-exploration": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "researcher"
+      ]
+    },
+    "codex-review": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "reviewer"
+      ]
+    },
+    "codex-subagents": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "planner"
+      ]
+    },
+    "codex-testing": {
+      "supported_models": [
+        "any"
+      ],
+      "supported_agents": [
+        "tester"
+      ]
+    }
+  }
+}

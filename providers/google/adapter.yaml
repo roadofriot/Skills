@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: google
+display_name: "Google"
+license_posture: reference-and-metadata
+default_source_priority: 1
+endpoints:
+  docs: "https://ai.google.dev"
+  github: "https://github.com/google"
+parsers:
+  skill_format: gemini-skill
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

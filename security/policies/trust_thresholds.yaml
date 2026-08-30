@@ -1,0 +1,5 @@
+# Minimum scores for publication.
+min_quality_score: 60
+min_confidence_score: 50
+require_security_status: [scanned, trusted]
+require_tests_pass: true

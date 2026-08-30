@@ -1,0 +1,50 @@
+{
+  "name": "svelte",
+  "version": "1.0.0",
+  "description": "Build Svelte and SvelteKit applications.",
+  "category": "frameworks",
+  "domain": "frontend",
+  "tags": [
+    "svelte"
+  ],
+  "triggers": [
+    "svelte component",
+    "sveltekit"
+  ],
+  "capabilities": [
+    "svelte.build"
+  ],
+  "dependencies": [
+    "core.frontend-development"
+  ],
+  "required_tools": [
+    "file-read",
+    "file-write",
+    "shell"
+  ],
+  "supported_models": [
+    "any"
+  ],
+  "supported_agents": [
+    "coder"
+  ],
+  "sources": [],
+  "provenance": {
+    "original_source": "authored",
+    "original_version": "1.0.0",
+    "original_license": "MIT",
+    "upstream_commit": null,
+    "import_date": "2026-08-26T00:46:27Z",
+    "normalization_version": "1.0.0",
+    "fusion_history": [],
+    "security_scan": null,
+    "benchmark_history": []
+  },
+  "license": "MIT",
+  "security_status": "scanned",
+  "quality_score": null,
+  "confidence_score": null,
+  "last_verified": "2026-08-26T00:46:27Z",
+  "last_updated": "2026-08-26T00:46:27Z",
+  "status": "published"
+}

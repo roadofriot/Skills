@@ -1,0 +1,66 @@
+# Provider configuration template. Copy to providers.yaml and edit.
+# Secrets must NEVER be stored here. Use .env or OS secret storage.
+
+providers:
+  anthropic:
+    enabled: true
+    license_posture: reference-and-metadata
+  openai:
+    enabled: true
+    license_posture: reference-and-metadata
+  nvidia:
+    enabled: true
+    license_posture: reference-and-metadata
+  google:
+    enabled: true
+    license_posture: reference-and-metadata
+  github:
+    enabled: true
+    license_posture: per-repo
+  microsoft:
+    enabled: false
+    license_posture: reference
+  aws:
+    enabled: false
+    license_posture: reference
+  azure:
+    enabled: false
+    license_posture: reference
+  vercel:
+    enabled: true
+    license_posture: reference
+  cloudflare:
+    enabled: true
+    license_posture: reference
+  supabase:
+    enabled: true
+    license_posture: reference
+  docker:
+    enabled: true
+    license_posture: reference
+  kubernetes:
+    enabled: true
+    license_posture: reference
+  terraform:
+    enabled: true
+    license_posture: reference
+  huggingface:
+    enabled: true
+    license_posture: per-repo
+  ollama:
+    enabled: true
+    license_posture: reference
+  community:
+    enabled: false        # opt-in only
+    license_posture: opt-in
+
+defaults:
+  source_priority:
+    - official-docs
+    - official-github
+    - verified-skill
+    - trusted-ecosystem
+    - high-quality-community
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: microsoft
+display_name: "Microsoft"
+license_posture: reference
+default_source_priority: 1
+endpoints:
+  docs: "https://learn.microsoft.com"
+  github: "https://github.com/microsoft"
+parsers:
+  skill_format: various
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

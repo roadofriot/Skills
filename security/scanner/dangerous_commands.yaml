@@ -1,0 +1,10 @@
+# Dangerous shell command patterns. Mirrors policies/blocked_commands.yaml.
+patterns:
+  - "rm\\s+-rf\\s+(/|~|\\*|$HOME)"
+  - "curl\\s+[^|]+\\|\\s*(sh|bash)"
+  - "wget\\s+[^|]+\\|\\s*(sh|bash)"
+  - "chmod\\s+777"
+  - "mkfs"
+  - "dd\\s+if=/dev/(zero|random|urandom)"
+  - "shutdown|reboot|halt"
+  - ":\\(\\)\\{.*\\};:"

@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: huggingface
+display_name: "Hugging Face"
+license_posture: per-repo
+default_source_priority: 1
+endpoints:
+  docs: "https://huggingface.co/docs"
+  github: "https://github.com/huggingface"
+parsers:
+  skill_format: model-card
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

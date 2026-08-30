@@ -1,0 +1,20 @@
+# Source discovery rules for Cloudflare.
+repositories:
+  - url: https://github.com/cloudflare
+    branch: main
+    paths:
+      - 'skills/*'
+      - 'docs/agent-skills/*'
+    trusted: true
+documentation:
+  - url: https://developers.cloudflare.com
+    crawl_depth: 2
+    trusted: true
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "cloudflare-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

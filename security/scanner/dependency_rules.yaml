@@ -1,0 +1,14 @@
+# Vulnerable dependency version ranges (illustrative; keep updated).
+rules:
+  - package: "lodash"
+    vulnerable_range: "<4.17.21"
+    cve: CVE-2021-23337
+  - package: "axios"
+    vulnerable_range: "<0.21.2"
+    cve: CVE-2021-3749
+  - package: "log4j"
+    vulnerable_range: "<2.17.0"
+    cve: CVE-2021-44228
+  - package: "requests"
+    vulnerable_range: "<2.32.0"
+    cve: CVE-2024-35195

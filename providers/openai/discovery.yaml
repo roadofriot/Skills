@@ -1,0 +1,20 @@
+# Source discovery rules for OpenAI.
+repositories:
+  - url: https://github.com/openai
+    branch: main
+    paths:
+      - 'skills/*'
+      - 'docs/agent-skills/*'
+    trusted: true
+documentation:
+  - url: https://platform.openai.com/docs
+    crawl_depth: 2
+    trusted: true
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "openai-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

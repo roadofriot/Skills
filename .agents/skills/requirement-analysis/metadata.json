@@ -1,0 +1,50 @@
+{
+  "name": "requirement-analysis",
+  "version": "1.0.0",
+  "description": "Translate a user request into a structured TaskSpec with goals, constraints, deliverables, and acceptance criteria.",
+  "category": "core",
+  "domain": "planning",
+  "tags": [
+    "requirements",
+    "planning",
+    "spec"
+  ],
+  "triggers": [
+    "what does the user want",
+    "gather requirements",
+    "define the task"
+  ],
+  "capabilities": [
+    "requirements.extract",
+    "task.spec"
+  ],
+  "dependencies": [],
+  "required_tools": [
+    "file-read"
+  ],
+  "supported_models": [
+    "any"
+  ],
+  "supported_agents": [
+    "planner"
+  ],
+  "sources": [],
+  "provenance": {
+    "original_source": "authored",
+    "original_version": "1.0.0",
+    "original_license": "MIT",
+    "upstream_commit": null,
+    "import_date": "2026-08-26T00:41:26Z",
+    "normalization_version": "1.0.0",
+    "fusion_history": [],
+    "security_scan": null,
+    "benchmark_history": []
+  },
+  "license": "MIT",
+  "security_status": "scanned",
+  "quality_score": null,
+  "confidence_score": null,
+  "last_verified": "2026-08-26T00:41:26Z",
+  "last_updated": "2026-08-26T00:41:26Z",
+  "status": "published"
+}

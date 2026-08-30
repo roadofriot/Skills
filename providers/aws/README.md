@@ -1,0 +1,46 @@
+# AWS Provider Adapter
+
+> Adapter for the AWS ecosystem.
+
+## Overview
+Bedrock, Lambda, CDK, SDK samples.
+
+## Source Priority
+Official documentation → https://aws.amazon.com/docs
+Official GitHub → https://github.com/aws
+
+## License Posture
+**reference** — see [`docs/PROVIDER_MATRIX.md`](../../docs/PROVIDER_MATRIX.md).
+
+- `reference-and-metadata`: skill content is NOT copied; only metadata + source URL stored.
+- `per-repo`: license checked per source; copied only when redistributable.
+- `reference`: documentation referenced; adapter exposes install mechanism.
+- `opt-in`: disabled by default; user must explicitly enable.
+
+## Files
+| File | Purpose |
+|------|---------|
+| `adapter.yaml` | Data-driven config |
+| `discovery.yaml` | Source / repo / file patterns |
+| `parser.py` | Provider format → Universal Skill |
+| `provenance.template.json` | Provenance record template |
+| `README.md` | This file |
+
+## Skill Format
+Detected format: `various`
+
+## Resilience
+- All URLs and patterns are data-driven.
+- Parser fails safe (unrecognized format → quarantine).
+- Version detection records commit SHA / tag / version.
+- Update detection compares recorded upstream version against current upstream.
+
+## Known Limitations
+- Bedrock, Lambda, CDK, SDK samples.
+
+## Usage
+```bash
+vibe-skills discover --provider aws
+vibe-skills scan aws
+vibe-skills list --provider aws
+```

@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: ollama
+display_name: "Ollama"
+license_posture: reference
+default_source_priority: 1
+endpoints:
+  docs: "https://ollama.com/library"
+  github: "https://github.com/ollama"
+parsers:
+  skill_format: modelfile
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: kubernetes
+display_name: "Kubernetes"
+license_posture: reference
+default_source_priority: 1
+endpoints:
+  docs: "https://kubernetes.io/docs"
+  github: "https://github.com/kubernetes"
+parsers:
+  skill_format: various
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

@@ -1,0 +1,20 @@
+# Source discovery rules for Terraform.
+repositories:
+  - url: https://github.com/hashicorp
+    branch: main
+    paths:
+      - 'skills/*'
+      - 'docs/agent-skills/*'
+    trusted: true
+documentation:
+  - url: https://developer.hashicorp.com
+    crawl_depth: 2
+    trusted: true
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "terraform-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

@@ -1,0 +1,15 @@
+# Provider adapter configuration — data-driven, no hardcoded URLs in parsers.
+name: anthropic
+display_name: "Anthropic"
+license_posture: reference-and-metadata
+default_source_priority: 1
+endpoints:
+  docs: "https://docs.anthropic.com"
+  github: "https://github.com/anthropics"
+parsers:
+  skill_format: skill-md
+  metadata_format: auto
+resilience:
+  retry: 3
+  timeout: 30
+  fail_safe: quarantine

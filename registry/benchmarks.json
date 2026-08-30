@@ -1,0 +1,30 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-08-26T00:49:20Z",
+  "categories": [
+    "frontend",
+    "backend",
+    "database",
+    "devops",
+    "ai",
+    "mobile",
+    "security",
+    "debugging",
+    "refactoring",
+    "architecture",
+    "testing",
+    "documentation"
+  ],
+  "metrics": [
+    "task_success_rate",
+    "code_correctness",
+    "test_pass_rate",
+    "regression_rate",
+    "security_violations",
+    "tool_success_rate",
+    "token_usage",
+    "latency",
+    "human_approval",
+    "hallucination_rate"
+  ]
+}

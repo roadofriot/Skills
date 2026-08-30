@@ -1,0 +1,48 @@
+{
+  "name": "mcp",
+  "version": "1.0.0",
+  "description": "Use MCP to expose tools, resources, and prompts to models.",
+  "category": "ai",
+  "domain": "ai",
+  "tags": [
+    "mcp",
+    "tools"
+  ],
+  "triggers": [
+    "mcp server",
+    "model context protocol"
+  ],
+  "capabilities": [
+    "mcp.build"
+  ],
+  "dependencies": [],
+  "required_tools": [
+    "file-read",
+    "file-write"
+  ],
+  "supported_models": [
+    "any"
+  ],
+  "supported_agents": [
+    "coder"
+  ],
+  "sources": [],
+  "provenance": {
+    "original_source": "authored",
+    "original_version": "1.0.0",
+    "original_license": "MIT",
+    "upstream_commit": null,
+    "import_date": "2026-08-26T00:42:38Z",
+    "normalization_version": "1.0.0",
+    "fusion_history": [],
+    "security_scan": null,
+    "benchmark_history": []
+  },
+  "license": "MIT",
+  "security_status": "scanned",
+  "quality_score": null,
+  "confidence_score": null,
+  "last_verified": "2026-08-26T00:42:38Z",
+  "last_updated": "2026-08-26T00:42:38Z",
+  "status": "published"
+}

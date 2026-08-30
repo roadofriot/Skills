@@ -1,0 +1,13 @@
+# Source discovery rules for Community.
+repositories:
+  []  # no official repository
+documentation:
+  []  # no official docs
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "community-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

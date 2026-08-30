@@ -1,0 +1,4362 @@
+{
+  "version": "1.0.0",
+  "generated_at": "2026-08-26T00:49:20Z",
+  "total_skills": 140,
+  "skills": [
+    {
+      "name": "agent-development",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Build LLM agents with planning, memory, and tool use.",
+      "capabilities": [
+        "agent.build",
+        "loop.design"
+      ],
+      "triggers": [
+        "build an agent",
+        "agent loop"
+      ],
+      "tags": [
+        "agents",
+        "llm"
+      ],
+      "dependencies": [
+        "ai.tool-calling"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/agent-development"
+    },
+    {
+      "name": "ai-security",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Secure LLM applications against prompt injection, data exfiltration, and abuse.",
+      "capabilities": [
+        "ai.secure"
+      ],
+      "triggers": [
+        "ai security",
+        "prompt injection"
+      ],
+      "tags": [
+        "security"
+      ],
+      "dependencies": [
+        "core.security-review",
+        "ai.guardrails"
+      ],
+      "supported_agents": [
+        "security"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/ai-security"
+    },
+    {
+      "name": "benchmarking",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Benchmark models and skills on standardized tasks.",
+      "capabilities": [
+        "benchmark.run"
+      ],
+      "triggers": [
+        "benchmark the model",
+        "benchmark"
+      ],
+      "tags": [
+        "benchmark"
+      ],
+      "dependencies": [
+        "ai.evaluation"
+      ],
+      "supported_agents": [
+        "tester"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/benchmarking"
+    },
+    {
+      "name": "embeddings",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Generate, store, and use vector embeddings for similarity and retrieval.",
+      "capabilities": [
+        "embeddings.generate"
+      ],
+      "triggers": [
+        "embeddings",
+        "vector embedding"
+      ],
+      "tags": [
+        "embeddings",
+        "vectors"
+      ],
+      "dependencies": [
+        "ai.rag"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/embeddings"
+    },
+    {
+      "name": "evaluation",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Evaluate LLM outputs with metrics, rubrics, and human review.",
+      "capabilities": [
+        "eval.run",
+        "metrics.compute"
+      ],
+      "triggers": [
+        "evaluate the model",
+        "llm evaluation"
+      ],
+      "tags": [
+        "eval"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "tester"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/evaluation"
+    },
+    {
+      "name": "fine-tuning",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Fine-tune models on domain data with proper evaluation.",
+      "capabilities": [
+        "finetune.run"
+      ],
+      "triggers": [
+        "fine-tune",
+        "train a model"
+      ],
+      "tags": [
+        "training"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/fine-tuning"
+    },
+    {
+      "name": "guardrails",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Add input and output guardrails to LLM applications.",
+      "capabilities": [
+        "guardrails.apply"
+      ],
+      "triggers": [
+        "guardrails",
+        "safety filters"
+      ],
+      "tags": [
+        "safety",
+        "guardrails"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "security"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/guardrails"
+    },
+    {
+      "name": "inference",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Optimize LLM inference for latency, throughput, and cost.",
+      "capabilities": [
+        "inference.optimize"
+      ],
+      "triggers": [
+        "optimize inference",
+        "low latency"
+      ],
+      "tags": [
+        "inference"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/inference"
+    },
+    {
+      "name": "local-llm",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Run and serve LLMs locally with Ollama, llama.cpp, or vLLM.",
+      "capabilities": [
+        "local.serve"
+      ],
+      "triggers": [
+        "local llm",
+        "ollama",
+        "llama.cpp"
+      ],
+      "tags": [
+        "local-llm"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/local-llm"
+    },
+    {
+      "name": "mcp",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Use MCP to expose tools, resources, and prompts to models.",
+      "capabilities": [
+        "mcp.build"
+      ],
+      "triggers": [
+        "mcp server",
+        "model context protocol"
+      ],
+      "tags": [
+        "mcp",
+        "tools"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/mcp"
+    },
+    {
+      "name": "model-routing",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Route tasks across multiple models based on capability and cost.",
+      "capabilities": [
+        "model.route"
+      ],
+      "triggers": [
+        "route to model",
+        "model router"
+      ],
+      "tags": [
+        "routing",
+        "models"
+      ],
+      "dependencies": [
+        "ai.model-selection"
+      ],
+      "supported_agents": [
+        "planner"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/model-routing"
+    },
+    {
+      "name": "model-selection",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Choose the right model for a task based on capability, cost, latency, and constraints.",
+      "capabilities": [
+        "model.select"
+      ],
+      "triggers": [
+        "choose a model",
+        "which model"
+      ],
+      "tags": [
+        "models",
+        "routing"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "planner"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/model-selection"
+    },
+    {
+      "name": "multi-agent",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Coordinate multiple agents with clear roles and communication.",
+      "capabilities": [
+        "agents.orchestrate"
+      ],
+      "triggers": [
+        "multi-agent",
+        "agent coordination"
+      ],
+      "tags": [
+        "agents",
+        "orchestration"
+      ],
+      "dependencies": [
+        "ai.agent-development"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/multi-agent"
+    },
+    {
+      "name": "multimodal",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Build applications that combine text, image, audio, and video.",
+      "capabilities": [
+        "multimodal.build"
+      ],
+      "triggers": [
+        "multimodal",
+        "image input",
+        "audio input"
+      ],
+      "tags": [
+        "multimodal"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/multimodal"
+    },
+    {
+      "name": "prompt-engineering",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Design effective prompts with clear roles, instructions, examples, and constraints.",
+      "capabilities": [
+        "prompt.design"
+      ],
+      "triggers": [
+        "write a prompt",
+        "prompt template"
+      ],
+      "tags": [
+        "prompts",
+        "llm"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/prompt-engineering"
+    },
+    {
+      "name": "rag",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Build RAG pipelines with chunking, embedding, retrieval, and citation.",
+      "capabilities": [
+        "rag.build",
+        "retrieval.run"
+      ],
+      "triggers": [
+        "rag pipeline",
+        "retrieval augmented"
+      ],
+      "tags": [
+        "rag",
+        "retrieval"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/rag"
+    },
+    {
+      "name": "streaming",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Stream LLM outputs for low-latency UX.",
+      "capabilities": [
+        "stream.output"
+      ],
+      "triggers": [
+        "stream responses",
+        "streaming"
+      ],
+      "tags": [
+        "streaming"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/streaming"
+    },
+    {
+      "name": "tool-calling",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Design and use tool-calling interfaces for LLM agents.",
+      "capabilities": [
+        "tools.design",
+        "tools.call"
+      ],
+      "triggers": [
+        "tool calling",
+        "function calling"
+      ],
+      "tags": [
+        "tools",
+        "agents"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/tool-calling"
+    },
+    {
+      "name": "vector-search",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Build and tune vector search indexes for fast similarity retrieval.",
+      "capabilities": [
+        "vectors.search"
+      ],
+      "triggers": [
+        "vector search",
+        "similarity search"
+      ],
+      "tags": [
+        "vectors",
+        "search"
+      ],
+      "dependencies": [
+        "ai.embeddings"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/vector-search"
+    },
+    {
+      "name": "voice-ai",
+      "version": "1.0.0",
+      "category": "ai",
+      "domain": "ai",
+      "description": "Build speech-to-text and text-to-speech applications.",
+      "capabilities": [
+        "voice.build"
+      ],
+      "triggers": [
+        "voice ai",
+        "speech to text",
+        "text to speech"
+      ],
+      "tags": [
+        "voice"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/ai/voice-ai"
+    },
+    {
+      "name": "agentic-coding",
+      "version": "1.0.0",
+      "category": "anthropic-specialization",
+      "domain": "agentic",
+      "description": "Use Claude for agentic coding with tool use and subagents.",
+      "capabilities": [
+        "claude.agentic"
+      ],
+      "triggers": [
+        "agentic coding",
+        "claude coding"
+      ],
+      "tags": [
+        "claude",
+        "agentic"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/anthropic-specialization/agentic-coding"
+    },
+    {
+      "name": "claude-code-review",
+      "version": "1.0.0",
+      "category": "anthropic-specialization",
+      "domain": "review",
+      "description": "Use Claude for code review with context and subagents.",
+      "capabilities": [
+        "claude.review"
+      ],
+      "triggers": [
+        "claude code review",
+        "ai review"
+      ],
+      "tags": [
+        "claude",
+        "review"
+      ],
+      "dependencies": [
+        "core.code-review"
+      ],
+      "supported_agents": [
+        "reviewer"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/anthropic-specialization/claude-code-review"
+    },
+    {
+      "name": "claude-debugging",
+      "version": "1.0.0",
+      "category": "anthropic-specialization",
+      "domain": "debugging",
+      "description": "Use Claude's agentic debugging loop with bisection and subagents.",
+      "capabilities": [
+        "claude.debug"
+      ],
+      "triggers": [
+        "claude debugging",
+        "agentic debugging"
+      ],
+      "tags": [
+        "claude",
+        "debugging"
+      ],
+      "dependencies": [
+        "core.debugging"
+      ],
+      "supported_agents": [
+        "debugger"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/anthropic-specialization/claude-debugging"
+    },
+    {
+      "name": "claude-mcp",
+      "version": "1.0.0",
+      "category": "anthropic-specialization",
+      "domain": "mcp",
+      "description": "Use MCP to extend Claude with tools, resources, and prompts.",
+      "capabilities": [
+        "claude.mcp"
+      ],
+      "triggers": [
+        "claude mcp",
+        "mcp tools"
+      ],
+      "tags": [
+        "claude",
+        "mcp"
+      ],
+      "dependencies": [
+        "ai.mcp"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/anthropic-specialization/claude-mcp"
+    },
+    {
+      "name": "claude-refactoring",
+      "version": "1.0.0",
+      "category": "anthropic-specialization",
+      "domain": "refactoring",
+      "description": "Use Claude for behavior-preserving refactoring with tests.",
+      "capabilities": [
+        "claude.refactor"
+      ],
+      "triggers": [
+        "claude refactoring",
+        "ai refactor"
+      ],
+      "tags": [
+        "claude",
+        "refactoring"
+      ],
+      "dependencies": [
+        "core.refactoring"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/anthropic-specialization/claude-refactoring"
+    },
+    {
+      "name": "claude-tool-use",
+      "version": "1.0.0",
+      "category": "anthropic-specialization",
+      "domain": "tools",
+      "description": "Design tool use for Claude with clear schemas and error handling.",
+      "capabilities": [
+        "claude.tools"
+      ],
+      "triggers": [
+        "claude tool use",
+        "function calling"
+      ],
+      "tags": [
+        "claude",
+        "tools"
+      ],
+      "dependencies": [
+        "ai.tool-calling"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/anthropic-specialization/claude-tool-use"
+    },
+    {
+      "name": "parallel-workflows",
+      "version": "1.0.0",
+      "category": "anthropic-specialization",
+      "domain": "agentic",
+      "description": "Run parallel Claude workflows for speed and breadth.",
+      "capabilities": [
+        "claude.parallel"
+      ],
+      "triggers": [
+        "parallel workflows",
+        "parallel claude"
+      ],
+      "tags": [
+        "claude",
+        "parallel"
+      ],
+      "dependencies": [
+        "anthropic-specialization.subagents"
+      ],
+      "supported_agents": [
+        "planner"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/anthropic-specialization/parallel-workflows"
+    },
+    {
+      "name": "subagents",
+      "version": "1.0.0",
+      "category": "anthropic-specialization",
+      "domain": "agentic",
+      "description": "Use Claude subagents for parallel and delegated work.",
+      "capabilities": [
+        "claude.subagent"
+      ],
+      "triggers": [
+        "subagents",
+        "parallel agents"
+      ],
+      "tags": [
+        "claude",
+        "subagents"
+      ],
+      "dependencies": [
+        "ai.multi-agent"
+      ],
+      "supported_agents": [
+        "planner"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/anthropic-specialization/subagents"
+    },
+    {
+      "name": "api-design",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "api",
+      "description": "Design REST, GraphQL, and gRPC APIs with consistent contracts, versioning, and error handling.",
+      "capabilities": [
+        "api.design",
+        "contract.define"
+      ],
+      "triggers": [
+        "design the api",
+        "rest endpoints",
+        "graphql schema"
+      ],
+      "tags": [
+        "api",
+        "rest",
+        "graphql",
+        "grpc"
+      ],
+      "dependencies": [
+        "core.architecture"
+      ],
+      "supported_agents": [
+        "architect"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/api-design"
+    },
+    {
+      "name": "architecture",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "architecture",
+      "description": "Design end-to-end system architecture: service boundaries, data flow, technology choices, and trade-offs.",
+      "capabilities": [
+        "architecture.design",
+        "system.partitioning"
+      ],
+      "triggers": [
+        "design the architecture",
+        "system design",
+        "service boundaries"
+      ],
+      "tags": [
+        "architecture",
+        "system-design",
+        "design"
+      ],
+      "dependencies": [
+        "core.requirement-analysis"
+      ],
+      "supported_agents": [
+        "planner",
+        "architect"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/architecture"
+    },
+    {
+      "name": "backend-development",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "backend",
+      "description": "Implement backend services with Python (FastAPI/Django), Node.js (Express/NestJS), Go, or Rust.",
+      "capabilities": [
+        "backend.implement",
+        "endpoint.build"
+      ],
+      "triggers": [
+        "build the backend",
+        "api endpoint",
+        "service implementation"
+      ],
+      "tags": [
+        "backend",
+        "api",
+        "server"
+      ],
+      "dependencies": [
+        "core.api-design",
+        "core.database-design"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/backend-development"
+    },
+    {
+      "name": "ci-cd",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "devops",
+      "description": "Design and implement continuous integration and delivery pipelines.",
+      "capabilities": [
+        "cicd.design",
+        "pipeline.build"
+      ],
+      "triggers": [
+        "ci pipeline",
+        "cd pipeline",
+        "automate deployment"
+      ],
+      "tags": [
+        "ci-cd",
+        "pipeline",
+        "automation"
+      ],
+      "dependencies": [
+        "core.git",
+        "core.testing"
+      ],
+      "supported_agents": [
+        "coder",
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/ci-cd"
+    },
+    {
+      "name": "code-review",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "quality",
+      "description": "Review code for correctness, maintainability, security, and conventions.",
+      "capabilities": [
+        "code.review",
+        "issues.surface"
+      ],
+      "triggers": [
+        "review this code",
+        "code review",
+        "give feedback"
+      ],
+      "tags": [
+        "review",
+        "feedback",
+        "quality"
+      ],
+      "dependencies": [
+        "core.coding",
+        "core.security-review"
+      ],
+      "supported_agents": [
+        "reviewer"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/code-review"
+    },
+    {
+      "name": "coding",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "engineering",
+      "description": "Write clean, idiomatic, well-tested code following the project's conventions.",
+      "capabilities": [
+        "code.write",
+        "conventions.follow"
+      ],
+      "triggers": [
+        "write the code",
+        "implement",
+        "code this"
+      ],
+      "tags": [
+        "coding",
+        "implementation",
+        "best-practices"
+      ],
+      "dependencies": [
+        "core.requirement-analysis"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/coding"
+    },
+    {
+      "name": "database-design",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "database",
+      "description": "Design database schemas, indexes, and access patterns for relational and non-relational stores.",
+      "capabilities": [
+        "database.design",
+        "schema.normalize"
+      ],
+      "triggers": [
+        "design the database",
+        "schema design",
+        "data model"
+      ],
+      "tags": [
+        "database",
+        "schema",
+        "indexing"
+      ],
+      "dependencies": [
+        "core.architecture"
+      ],
+      "supported_agents": [
+        "architect"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/database-design"
+    },
+    {
+      "name": "debugging",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "engineering",
+      "description": "Systematically diagnose and fix bugs using trace analysis, bisection, and subagent delegation.",
+      "capabilities": [
+        "bug.diagnose",
+        "fix.apply"
+      ],
+      "triggers": [
+        "debug",
+        "fix the bug",
+        "diagnose the error"
+      ],
+      "tags": [
+        "debugging",
+        "diagnosis",
+        "fixing"
+      ],
+      "dependencies": [
+        "core.coding",
+        "core.testing"
+      ],
+      "supported_agents": [
+        "debugger"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/debugging"
+    },
+    {
+      "name": "dependency-management",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "engineering",
+      "description": "Manage dependencies: pinning, updating, auditing, and locking.",
+      "capabilities": [
+        "deps.manage",
+        "audit.run"
+      ],
+      "triggers": [
+        "update dependencies",
+        "audit packages",
+        "pin versions"
+      ],
+      "tags": [
+        "dependencies",
+        "packages",
+        "audit"
+      ],
+      "dependencies": [
+        "core.coding"
+      ],
+      "supported_agents": [
+        "coder",
+        "security"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/dependency-management"
+    },
+    {
+      "name": "deployment",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "devops",
+      "description": "Deploy applications to cloud, container, or serverless platforms safely.",
+      "capabilities": [
+        "deploy.run",
+        "rollback.plan"
+      ],
+      "triggers": [
+        "deploy",
+        "rollout",
+        "release"
+      ],
+      "tags": [
+        "deployment",
+        "release",
+        "rollout"
+      ],
+      "dependencies": [
+        "core.ci-cd",
+        "core.docker"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/deployment"
+    },
+    {
+      "name": "docker",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "devops",
+      "description": "Build, optimize, and run containers with Docker and Compose.",
+      "capabilities": [
+        "docker.build",
+        "image.optimize"
+      ],
+      "triggers": [
+        "dockerfile",
+        "docker compose",
+        "containerize"
+      ],
+      "tags": [
+        "docker",
+        "containers",
+        "compose"
+      ],
+      "dependencies": [
+        "core.ci-cd"
+      ],
+      "supported_agents": [
+        "coder",
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/docker"
+    },
+    {
+      "name": "documentation",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "docs",
+      "description": "Write clear, maintainable documentation: READMEs, API references, and inline docs.",
+      "capabilities": [
+        "docs.write",
+        "audience.target"
+      ],
+      "triggers": [
+        "write docs",
+        "readme",
+        "api reference"
+      ],
+      "tags": [
+        "documentation",
+        "readme",
+        "api-docs"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "docs"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/documentation"
+    },
+    {
+      "name": "e2e-testing",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "quality",
+      "description": "Automate full user journeys through the real system.",
+      "capabilities": [
+        "tests.e2e",
+        "journeys.automate"
+      ],
+      "triggers": [
+        "e2e tests",
+        "user journey",
+        "end to end"
+      ],
+      "tags": [
+        "e2e",
+        "user-journey",
+        "automation"
+      ],
+      "dependencies": [
+        "core.testing"
+      ],
+      "supported_agents": [
+        "tester"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/e2e-testing"
+    },
+    {
+      "name": "error-analysis",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "engineering",
+      "description": "Analyze errors, stack traces, and logs to identify root causes.",
+      "capabilities": [
+        "errors.analyze",
+        "rootcause.find"
+      ],
+      "triggers": [
+        "analyze the error",
+        "stack trace",
+        "root cause"
+      ],
+      "tags": [
+        "errors",
+        "logs",
+        "diagnosis"
+      ],
+      "dependencies": [
+        "core.debugging",
+        "core.observability"
+      ],
+      "supported_agents": [
+        "debugger"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/error-analysis"
+    },
+    {
+      "name": "frontend-development",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "frontend",
+      "description": "Implement frontend code with frameworks like React, Next.js, Vue, Svelte, or Angular.",
+      "capabilities": [
+        "frontend.implement",
+        "component.build"
+      ],
+      "triggers": [
+        "build the frontend",
+        "react component",
+        "nextjs page"
+      ],
+      "tags": [
+        "frontend",
+        "react",
+        "nextjs",
+        "vue"
+      ],
+      "dependencies": [
+        "core.ui-design"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/frontend-development"
+    },
+    {
+      "name": "git",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "vcs",
+      "description": "Use Git effectively: branching, commits, merges, rebases, and conflict resolution.",
+      "capabilities": [
+        "git.use",
+        "history.manage"
+      ],
+      "triggers": [
+        "git workflow",
+        "branch",
+        "commit"
+      ],
+      "tags": [
+        "git",
+        "version-control",
+        "branching"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/git"
+    },
+    {
+      "name": "github",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "vcs",
+      "description": "Use GitHub effectively: PRs, issues, Actions, code review, and project management.",
+      "capabilities": [
+        "github.use",
+        "prs.manage"
+      ],
+      "triggers": [
+        "open a pr",
+        "github actions",
+        "code review"
+      ],
+      "tags": [
+        "github",
+        "prs",
+        "actions"
+      ],
+      "dependencies": [
+        "core.git"
+      ],
+      "supported_agents": [
+        "coder",
+        "reviewer"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/github"
+    },
+    {
+      "name": "integration-testing",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "quality",
+      "description": "Test interactions between modules and external systems with controlled fixtures.",
+      "capabilities": [
+        "tests.integration",
+        "fixtures.build"
+      ],
+      "triggers": [
+        "integration tests",
+        "module interactions",
+        "contract tests"
+      ],
+      "tags": [
+        "integration",
+        "fixtures",
+        "contracts"
+      ],
+      "dependencies": [
+        "core.testing"
+      ],
+      "supported_agents": [
+        "tester"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/integration-testing"
+    },
+    {
+      "name": "mobile-development",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "mobile",
+      "description": "Implement mobile apps with Flutter, React Native, or Expo.",
+      "capabilities": [
+        "mobile.implement",
+        "screen.build"
+      ],
+      "triggers": [
+        "build the mobile app",
+        "flutter screen",
+        "react native navigation"
+      ],
+      "tags": [
+        "mobile",
+        "flutter",
+        "react-native",
+        "expo"
+      ],
+      "dependencies": [
+        "core.ui-design"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/mobile-development"
+    },
+    {
+      "name": "observability",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "ops",
+      "description": "Implement logging, metrics, and tracing for production systems.",
+      "capabilities": [
+        "obs.implement",
+        "telemetry.emit"
+      ],
+      "triggers": [
+        "add observability",
+        "logging",
+        "tracing"
+      ],
+      "tags": [
+        "observability",
+        "logging",
+        "metrics",
+        "tracing"
+      ],
+      "dependencies": [
+        "core.architecture"
+      ],
+      "supported_agents": [
+        "coder",
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/observability"
+    },
+    {
+      "name": "performance-optimization",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "performance",
+      "description": "Profile, identify bottlenecks, and optimize code and systems for latency and throughput.",
+      "capabilities": [
+        "perf.profile",
+        "bottleneck.fix"
+      ],
+      "triggers": [
+        "optimize",
+        "profile",
+        "improve performance"
+      ],
+      "tags": [
+        "performance",
+        "latency",
+        "throughput"
+      ],
+      "dependencies": [
+        "core.testing",
+        "core.observability"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/performance-optimization"
+    },
+    {
+      "name": "product-planning",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "planning",
+      "description": "Decompose a product idea into milestones, features, and prioritized tasks.",
+      "capabilities": [
+        "product.plan",
+        "milestones.define"
+      ],
+      "triggers": [
+        "plan the product",
+        "roadmap",
+        "feature breakdown"
+      ],
+      "tags": [
+        "product",
+        "roadmap",
+        "milestones"
+      ],
+      "dependencies": [
+        "core.requirement-analysis"
+      ],
+      "supported_agents": [
+        "planner"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/product-planning"
+    },
+    {
+      "name": "project-discovery",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "discovery",
+      "description": "Inspect an existing codebase to identify language, framework, package manager, build system, architecture, AI integrations, skill systems, configuration, tests, and documentation.",
+      "capabilities": [
+        "project.inspect",
+        "stack.detect"
+      ],
+      "triggers": [
+        "inspect the project",
+        "what does this codebase do",
+        "analyze the repo"
+      ],
+      "tags": [
+        "discovery",
+        "inspection",
+        "onboarding"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "planner",
+        "researcher"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/project-discovery"
+    },
+    {
+      "name": "refactoring",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "engineering",
+      "description": "Improve code structure without changing behavior, with tests as a safety net.",
+      "capabilities": [
+        "code.refactor",
+        "behavior.preserve"
+      ],
+      "triggers": [
+        "refactor",
+        "clean up",
+        "improve structure"
+      ],
+      "tags": [
+        "refactoring",
+        "cleanup",
+        "structure"
+      ],
+      "dependencies": [
+        "core.coding",
+        "core.testing"
+      ],
+      "supported_agents": [
+        "coder",
+        "reviewer"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/refactoring"
+    },
+    {
+      "name": "release-management",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "devops",
+      "description": "Plan, version, and ship releases with rollback safety.",
+      "capabilities": [
+        "release.plan",
+        "version.bump"
+      ],
+      "triggers": [
+        "cut a release",
+        "version the release",
+        "ship"
+      ],
+      "tags": [
+        "release",
+        "versioning",
+        "rollout"
+      ],
+      "dependencies": [
+        "core.ci-cd",
+        "core.deployment"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/release-management"
+    },
+    {
+      "name": "requirement-analysis",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "planning",
+      "description": "Translate a user request into a structured TaskSpec with goals, constraints, deliverables, and acceptance criteria.",
+      "capabilities": [
+        "requirements.extract",
+        "task.spec"
+      ],
+      "triggers": [
+        "what does the user want",
+        "gather requirements",
+        "define the task"
+      ],
+      "tags": [
+        "requirements",
+        "planning",
+        "spec"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "planner"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/requirement-analysis"
+    },
+    {
+      "name": "security-review",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "security",
+      "description": "Review code and configurations for vulnerabilities, secrets, and policy violations.",
+      "capabilities": [
+        "security.review",
+        "secrets.detect"
+      ],
+      "triggers": [
+        "security review",
+        "check for vulnerabilities",
+        "audit secrets"
+      ],
+      "tags": [
+        "security",
+        "vulnerabilities",
+        "secrets"
+      ],
+      "dependencies": [
+        "core.code-review"
+      ],
+      "supported_agents": [
+        "security"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/security-review"
+    },
+    {
+      "name": "system-design",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "architecture",
+      "description": "Design individual systems or subsystems with clear interfaces, failure modes, and scaling characteristics.",
+      "capabilities": [
+        "system.design",
+        "interface.define"
+      ],
+      "triggers": [
+        "design the system",
+        "subsystem design",
+        "interface design"
+      ],
+      "tags": [
+        "system-design",
+        "interfaces",
+        "scaling"
+      ],
+      "dependencies": [
+        "core.architecture"
+      ],
+      "supported_agents": [
+        "architect"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/system-design"
+    },
+    {
+      "name": "testing",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "quality",
+      "description": "Design and implement test suites with appropriate coverage and isolation.",
+      "capabilities": [
+        "tests.design",
+        "suites.build"
+      ],
+      "triggers": [
+        "write tests",
+        "test suite",
+        "coverage"
+      ],
+      "tags": [
+        "testing",
+        "coverage",
+        "suites"
+      ],
+      "dependencies": [
+        "core.coding"
+      ],
+      "supported_agents": [
+        "tester"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/testing"
+    },
+    {
+      "name": "ui-design",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "frontend",
+      "description": "Design user interfaces with clear hierarchy, accessibility, and responsiveness.",
+      "capabilities": [
+        "ui.design",
+        "layout.compose"
+      ],
+      "triggers": [
+        "design the ui",
+        "layout",
+        "component design"
+      ],
+      "tags": [
+        "ui",
+        "ux",
+        "design",
+        "accessibility"
+      ],
+      "dependencies": [
+        "core.requirement-analysis"
+      ],
+      "supported_agents": [
+        "planner",
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/ui-design"
+    },
+    {
+      "name": "unit-testing",
+      "version": "1.0.0",
+      "category": "core",
+      "domain": "quality",
+      "description": "Write isolated unit tests with mocks and stubs for dependencies.",
+      "capabilities": [
+        "tests.unit",
+        "mocks.build"
+      ],
+      "triggers": [
+        "unit tests",
+        "isolate",
+        "mock dependencies"
+      ],
+      "tags": [
+        "unit-testing",
+        "isolated",
+        "mocks"
+      ],
+      "dependencies": [
+        "core.testing"
+      ],
+      "supported_agents": [
+        "tester"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/core/unit-testing"
+    },
+    {
+      "name": "backup",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Design and test backup strategies.",
+      "capabilities": [
+        "backup.design"
+      ],
+      "triggers": [
+        "database backup",
+        "backup strategy"
+      ],
+      "tags": [
+        "backup"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/backup"
+    },
+    {
+      "name": "database-migrations",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Manage schema changes with forward-only migrations.",
+      "capabilities": [
+        "migrations.run"
+      ],
+      "triggers": [
+        "database migration",
+        "schema migration"
+      ],
+      "tags": [
+        "migrations"
+      ],
+      "dependencies": [
+        "core.database-design"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/database-migrations"
+    },
+    {
+      "name": "database-security",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Secure databases: least privilege, encryption, RLS, secrets.",
+      "capabilities": [
+        "db.secure"
+      ],
+      "triggers": [
+        "database security",
+        "rls"
+      ],
+      "tags": [
+        "security"
+      ],
+      "dependencies": [
+        "core.security-review"
+      ],
+      "supported_agents": [
+        "security"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/database-security"
+    },
+    {
+      "name": "graphql",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Design and implement GraphQL APIs with schemas and resolvers.",
+      "capabilities": [
+        "graphql.build"
+      ],
+      "triggers": [
+        "graphql api",
+        "graphql schema"
+      ],
+      "tags": [
+        "graphql",
+        "api"
+      ],
+      "dependencies": [
+        "core.api-design"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/graphql"
+    },
+    {
+      "name": "grpc",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Build gRPC services with Protocol Buffers.",
+      "capabilities": [
+        "grpc.build"
+      ],
+      "triggers": [
+        "grpc service",
+        "protobuf"
+      ],
+      "tags": [
+        "grpc",
+        "rpc"
+      ],
+      "dependencies": [
+        "core.api-design"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/grpc"
+    },
+    {
+      "name": "mongodb",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Design and query MongoDB document databases.",
+      "capabilities": [
+        "mongo.use"
+      ],
+      "triggers": [
+        "mongodb query",
+        "mongo schema"
+      ],
+      "tags": [
+        "mongodb",
+        "nosql"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/mongodb"
+    },
+    {
+      "name": "postgresql",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Design, query, and optimize PostgreSQL databases.",
+      "capabilities": [
+        "postgres.use"
+      ],
+      "triggers": [
+        "postgres query",
+        "postgresql schema"
+      ],
+      "tags": [
+        "postgres",
+        "sql"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/postgresql"
+    },
+    {
+      "name": "query-optimization",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Profile and optimize slow database queries.",
+      "capabilities": [
+        "query.optimize"
+      ],
+      "triggers": [
+        "optimize query",
+        "slow query"
+      ],
+      "tags": [
+        "performance"
+      ],
+      "dependencies": [
+        "core.performance-optimization"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/query-optimization"
+    },
+    {
+      "name": "recovery",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Plan and test disaster recovery for databases.",
+      "capabilities": [
+        "dr.plan"
+      ],
+      "triggers": [
+        "disaster recovery",
+        "recovery plan"
+      ],
+      "tags": [
+        "dr"
+      ],
+      "dependencies": [
+        "databases.backup"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/recovery"
+    },
+    {
+      "name": "redis",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Use Redis for caching, queues, and pub/sub.",
+      "capabilities": [
+        "redis.use"
+      ],
+      "triggers": [
+        "redis cache",
+        "redis queue"
+      ],
+      "tags": [
+        "redis",
+        "cache"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/redis"
+    },
+    {
+      "name": "rest",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Design and implement RESTful APIs with proper status codes and contracts.",
+      "capabilities": [
+        "rest.build"
+      ],
+      "triggers": [
+        "rest api",
+        "rest endpoints"
+      ],
+      "tags": [
+        "rest",
+        "api"
+      ],
+      "dependencies": [
+        "core.api-design"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/rest"
+    },
+    {
+      "name": "sqlite",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Use SQLite for embedded and small-scale databases.",
+      "capabilities": [
+        "sqlite.use"
+      ],
+      "triggers": [
+        "sqlite database",
+        "sqlite query"
+      ],
+      "tags": [
+        "sqlite",
+        "sql"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/sqlite"
+    },
+    {
+      "name": "supabase",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Build with Supabase: Postgres, Auth, Storage, Realtime, Edge Functions.",
+      "capabilities": [
+        "supabase.use"
+      ],
+      "triggers": [
+        "supabase auth",
+        "supabase query"
+      ],
+      "tags": [
+        "supabase",
+        "postgres"
+      ],
+      "dependencies": [
+        "databases.postgresql"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/supabase"
+    },
+    {
+      "name": "websockets",
+      "version": "1.0.0",
+      "category": "databases",
+      "domain": "database",
+      "description": "Build real-time applications with WebSockets.",
+      "capabilities": [
+        "ws.build"
+      ],
+      "triggers": [
+        "websocket",
+        "realtime"
+      ],
+      "tags": [
+        "websockets",
+        "realtime"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/databases/websockets"
+    },
+    {
+      "name": "aws",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "cloud",
+      "description": "Provision and operate workloads on AWS.",
+      "capabilities": [
+        "aws.use"
+      ],
+      "triggers": [
+        "aws service",
+        "ec2",
+        "s3",
+        "lambda"
+      ],
+      "tags": [
+        "aws",
+        "cloud"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/aws"
+    },
+    {
+      "name": "azure",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "cloud",
+      "description": "Provision and operate workloads on Azure.",
+      "capabilities": [
+        "azure.use"
+      ],
+      "triggers": [
+        "azure service",
+        "aks",
+        "functions"
+      ],
+      "tags": [
+        "azure",
+        "cloud"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/azure"
+    },
+    {
+      "name": "cloudflare",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "cloud",
+      "description": "Use Cloudflare Workers, D1, R2, and AI Gateway.",
+      "capabilities": [
+        "cloudflare.use"
+      ],
+      "triggers": [
+        "cloudflare workers",
+        "d1",
+        "r2"
+      ],
+      "tags": [
+        "cloudflare"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder",
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/cloudflare"
+    },
+    {
+      "name": "devops-logging",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "devops",
+      "description": "Implement structured, centralized logging.",
+      "capabilities": [
+        "logs.implement"
+      ],
+      "triggers": [
+        "logging",
+        "structured logs"
+      ],
+      "tags": [
+        "logging"
+      ],
+      "dependencies": [
+        "devops.devops-observability"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/devops-logging"
+    },
+    {
+      "name": "devops-monitoring",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "devops",
+      "description": "Monitor systems with metrics and alerts.",
+      "capabilities": [
+        "monitoring.build"
+      ],
+      "triggers": [
+        "monitoring",
+        "alerts",
+        "metrics"
+      ],
+      "tags": [
+        "monitoring"
+      ],
+      "dependencies": [
+        "devops.devops-observability"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/devops-monitoring"
+    },
+    {
+      "name": "devops-observability",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "devops",
+      "description": "Implement logging, metrics, and tracing for deployments.",
+      "capabilities": [
+        "devops.observe"
+      ],
+      "triggers": [
+        "observability",
+        "logging",
+        "metrics"
+      ],
+      "tags": [
+        "observability"
+      ],
+      "dependencies": [
+        "core.observability"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/devops-observability"
+    },
+    {
+      "name": "devops-secrets",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "devops",
+      "description": "Manage secrets across environments safely.",
+      "capabilities": [
+        "secrets.manage"
+      ],
+      "triggers": [
+        "secrets management",
+        "vault",
+        "secrets"
+      ],
+      "tags": [
+        "secrets",
+        "security"
+      ],
+      "dependencies": [
+        "core.security-review"
+      ],
+      "supported_agents": [
+        "security"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/devops-secrets"
+    },
+    {
+      "name": "disaster-recovery",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "devops",
+      "description": "Plan and test disaster recovery for the whole system.",
+      "capabilities": [
+        "dr.system"
+      ],
+      "triggers": [
+        "disaster recovery",
+        "dr plan"
+      ],
+      "tags": [
+        "dr"
+      ],
+      "dependencies": [
+        "databases.recovery",
+        "devops.rollback"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/disaster-recovery"
+    },
+    {
+      "name": "gcp",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "cloud",
+      "description": "Provision and operate workloads on Google Cloud.",
+      "capabilities": [
+        "gcp.use"
+      ],
+      "triggers": [
+        "gcp service",
+        "gke",
+        "cloud run"
+      ],
+      "tags": [
+        "gcp",
+        "cloud"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/gcp"
+    },
+    {
+      "name": "github-actions",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "devops",
+      "description": "Automate CI/CD with GitHub Actions workflows.",
+      "capabilities": [
+        "gha.use"
+      ],
+      "triggers": [
+        "github actions",
+        "ci workflow"
+      ],
+      "tags": [
+        "ci-cd",
+        "github"
+      ],
+      "dependencies": [
+        "core.ci-cd"
+      ],
+      "supported_agents": [
+        "coder",
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/github-actions"
+    },
+    {
+      "name": "kubernetes",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "devops",
+      "description": "Deploy and operate workloads on Kubernetes.",
+      "capabilities": [
+        "k8s.use"
+      ],
+      "triggers": [
+        "kubernetes manifest",
+        "helm chart",
+        "k8s deploy"
+      ],
+      "tags": [
+        "kubernetes",
+        "k8s"
+      ],
+      "dependencies": [
+        "devops.docker"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/kubernetes"
+    },
+    {
+      "name": "rollback",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "devops",
+      "description": "Plan and execute safe rollbacks.",
+      "capabilities": [
+        "rollback.run"
+      ],
+      "triggers": [
+        "rollback",
+        "revert deployment"
+      ],
+      "tags": [
+        "rollback"
+      ],
+      "dependencies": [
+        "core.deployment"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/rollback"
+    },
+    {
+      "name": "terraform",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "devops",
+      "description": "Provision infrastructure as code with Terraform.",
+      "capabilities": [
+        "terraform.use"
+      ],
+      "triggers": [
+        "terraform module",
+        "terraform apply"
+      ],
+      "tags": [
+        "terraform",
+        "iac"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/terraform"
+    },
+    {
+      "name": "vercel",
+      "version": "1.0.0",
+      "category": "devops",
+      "domain": "cloud",
+      "description": "Deploy Next.js and frontend apps on Vercel.",
+      "capabilities": [
+        "vercel.use"
+      ],
+      "triggers": [
+        "vercel deploy",
+        "vercel project"
+      ],
+      "tags": [
+        "vercel"
+      ],
+      "dependencies": [
+        "frameworks.nextjs"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/devops/vercel"
+    },
+    {
+      "name": "angular",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "frontend",
+      "description": "Build Angular applications with modules, services, and RxJS.",
+      "capabilities": [
+        "angular.build"
+      ],
+      "triggers": [
+        "angular component",
+        "angular service"
+      ],
+      "tags": [
+        "angular"
+      ],
+      "dependencies": [
+        "core.frontend-development"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/angular"
+    },
+    {
+      "name": "c",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "systems",
+      "description": "Write portable C with clear memory management and build systems.",
+      "capabilities": [
+        "c.write"
+      ],
+      "triggers": [
+        "c code",
+        "c library"
+      ],
+      "tags": [
+        "c"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/c"
+    },
+    {
+      "name": "cpp",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "systems",
+      "description": "Write modern C++ with RAII, STL, and CMake.",
+      "capabilities": [
+        "cpp.write"
+      ],
+      "triggers": [
+        "c++ code",
+        "cmake project"
+      ],
+      "tags": [
+        "cpp",
+        "c++"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/cpp"
+    },
+    {
+      "name": "dart",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "mobile",
+      "description": "Write idiomatic Dart code with null safety and async.",
+      "capabilities": [
+        "dart.write"
+      ],
+      "triggers": [
+        "dart code",
+        "dart async"
+      ],
+      "tags": [
+        "dart"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/dart"
+    },
+    {
+      "name": "django",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "backend",
+      "description": "Build Django applications with ORM, admin, and DRF.",
+      "capabilities": [
+        "django.build"
+      ],
+      "triggers": [
+        "django app",
+        "django model"
+      ],
+      "tags": [
+        "django",
+        "python"
+      ],
+      "dependencies": [
+        "frameworks.python"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/django"
+    },
+    {
+      "name": "expo",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "mobile",
+      "description": "Build Expo apps with managed workflow and EAS.",
+      "capabilities": [
+        "expo.build"
+      ],
+      "triggers": [
+        "expo app",
+        "eas build"
+      ],
+      "tags": [
+        "expo",
+        "react-native"
+      ],
+      "dependencies": [
+        "frameworks.react-native"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/expo"
+    },
+    {
+      "name": "express",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "backend",
+      "description": "Build Express.js APIs with middleware and routing.",
+      "capabilities": [
+        "express.build"
+      ],
+      "triggers": [
+        "express app",
+        "express api"
+      ],
+      "tags": [
+        "express",
+        "nodejs"
+      ],
+      "dependencies": [
+        "frameworks.nodejs"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/express"
+    },
+    {
+      "name": "fastapi",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "backend",
+      "description": "Build FastAPI services with async, Pydantic, and OpenAPI.",
+      "capabilities": [
+        "fastapi.build"
+      ],
+      "triggers": [
+        "fastapi app",
+        "fastapi endpoint"
+      ],
+      "tags": [
+        "fastapi",
+        "python"
+      ],
+      "dependencies": [
+        "frameworks.python"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/fastapi"
+    },
+    {
+      "name": "flutter",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "mobile",
+      "description": "Build Flutter apps with widgets, state management, and platform channels.",
+      "capabilities": [
+        "flutter.build"
+      ],
+      "triggers": [
+        "flutter app",
+        "flutter screen",
+        "dart"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "mobile"
+      ],
+      "dependencies": [
+        "core.mobile-development"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/flutter"
+    },
+    {
+      "name": "go",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "backend",
+      "description": "Write idiomatic Go with goroutines, interfaces, and modules.",
+      "capabilities": [
+        "go.write"
+      ],
+      "triggers": [
+        "go code",
+        "go service"
+      ],
+      "tags": [
+        "go",
+        "golang"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/go"
+    },
+    {
+      "name": "java",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "backend",
+      "description": "Write idiomatic Java with Maven/Gradle and modern features.",
+      "capabilities": [
+        "java.write"
+      ],
+      "triggers": [
+        "java code",
+        "maven project"
+      ],
+      "tags": [
+        "java"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/java"
+    },
+    {
+      "name": "kotlin",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "backend",
+      "description": "Write idiomatic Kotlin for JVM and Android.",
+      "capabilities": [
+        "kotlin.write"
+      ],
+      "triggers": [
+        "kotlin code",
+        "kotlin android"
+      ],
+      "tags": [
+        "kotlin"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/kotlin"
+    },
+    {
+      "name": "nestjs",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "backend",
+      "description": "Build NestJS applications with modules, providers, and DI.",
+      "capabilities": [
+        "nestjs.build"
+      ],
+      "triggers": [
+        "nestjs module",
+        "nestjs service"
+      ],
+      "tags": [
+        "nestjs",
+        "nodejs"
+      ],
+      "dependencies": [
+        "frameworks.nodejs"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/nestjs"
+    },
+    {
+      "name": "nextjs",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "frontend",
+      "description": "Build Next.js applications with App Router, SSR, SSG, and API routes.",
+      "capabilities": [
+        "nextjs.build"
+      ],
+      "triggers": [
+        "nextjs page",
+        "nextjs app router"
+      ],
+      "tags": [
+        "nextjs",
+        "react",
+        "ssr"
+      ],
+      "dependencies": [
+        "frameworks.react"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/nextjs"
+    },
+    {
+      "name": "nodejs",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "backend",
+      "description": "Build Node.js applications with npm/pnpm and modern JS.",
+      "capabilities": [
+        "node.build"
+      ],
+      "triggers": [
+        "nodejs app",
+        "node script"
+      ],
+      "tags": [
+        "nodejs",
+        "javascript"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/nodejs"
+    },
+    {
+      "name": "python",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "backend",
+      "description": "Write idiomatic Python with type hints, virtualenvs, and packaging.",
+      "capabilities": [
+        "python.write"
+      ],
+      "triggers": [
+        "python code",
+        "python script"
+      ],
+      "tags": [
+        "python"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/python"
+    },
+    {
+      "name": "react",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "frontend",
+      "description": "Build React components and applications with hooks, state, and best practices.",
+      "capabilities": [
+        "react.build"
+      ],
+      "triggers": [
+        "react component",
+        "react hooks"
+      ],
+      "tags": [
+        "react",
+        "frontend"
+      ],
+      "dependencies": [
+        "core.frontend-development"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/react"
+    },
+    {
+      "name": "react-native",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "mobile",
+      "description": "Build React Native apps with native modules and navigation.",
+      "capabilities": [
+        "rn.build"
+      ],
+      "triggers": [
+        "react native app",
+        "react native screen"
+      ],
+      "tags": [
+        "react-native",
+        "mobile"
+      ],
+      "dependencies": [
+        "frameworks.react"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/react-native"
+    },
+    {
+      "name": "rust",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "backend",
+      "description": "Write idiomatic Rust with ownership, traits, and cargo.",
+      "capabilities": [
+        "rust.write"
+      ],
+      "triggers": [
+        "rust code",
+        "cargo project"
+      ],
+      "tags": [
+        "rust"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/rust"
+    },
+    {
+      "name": "svelte",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "frontend",
+      "description": "Build Svelte and SvelteKit applications.",
+      "capabilities": [
+        "svelte.build"
+      ],
+      "triggers": [
+        "svelte component",
+        "sveltekit"
+      ],
+      "tags": [
+        "svelte"
+      ],
+      "dependencies": [
+        "core.frontend-development"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/svelte"
+    },
+    {
+      "name": "swift",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "mobile",
+      "description": "Write idiomatic Swift for iOS and server.",
+      "capabilities": [
+        "swift.write"
+      ],
+      "triggers": [
+        "swift code",
+        "swift package"
+      ],
+      "tags": [
+        "swift",
+        "ios"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/swift"
+    },
+    {
+      "name": "vue",
+      "version": "1.0.0",
+      "category": "frameworks",
+      "domain": "frontend",
+      "description": "Build Vue 3 applications with Composition API and Pinia.",
+      "capabilities": [
+        "vue.build"
+      ],
+      "triggers": [
+        "vue component",
+        "vue 3"
+      ],
+      "tags": [
+        "vue",
+        "frontend"
+      ],
+      "dependencies": [
+        "core.frontend-development"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/frameworks/vue"
+    },
+    {
+      "name": "android",
+      "version": "1.0.0",
+      "category": "google-specialization",
+      "domain": "mobile",
+      "description": "Build Android apps with Kotlin and modern Android tooling.",
+      "capabilities": [
+        "android.build"
+      ],
+      "triggers": [
+        "android app",
+        "kotlin android"
+      ],
+      "tags": [
+        "android",
+        "kotlin"
+      ],
+      "dependencies": [
+        "frameworks.kotlin"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/google-specialization/android"
+    },
+    {
+      "name": "firebase",
+      "version": "1.0.0",
+      "category": "google-specialization",
+      "domain": "backend",
+      "description": "Build apps with Firebase Auth, Firestore, and Functions.",
+      "capabilities": [
+        "firebase.use"
+      ],
+      "triggers": [
+        "firebase",
+        "firestore",
+        "firebase auth"
+      ],
+      "tags": [
+        "firebase",
+        "google"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/google-specialization/firebase"
+    },
+    {
+      "name": "gemini-api",
+      "version": "1.0.0",
+      "category": "google-specialization",
+      "domain": "ai",
+      "description": "Use the Gemini API for text, multimodal, and tool-calling.",
+      "capabilities": [
+        "gemini.use"
+      ],
+      "triggers": [
+        "gemini api",
+        "gemini"
+      ],
+      "tags": [
+        "gemini",
+        "google"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/google-specialization/gemini-api"
+    },
+    {
+      "name": "gemini-multimodal",
+      "version": "1.0.0",
+      "category": "google-specialization",
+      "domain": "multimodal",
+      "description": "Build multimodal applications with Gemini (image, audio, video).",
+      "capabilities": [
+        "gemini.multimodal"
+      ],
+      "triggers": [
+        "gemini multimodal",
+        "image input"
+      ],
+      "tags": [
+        "gemini",
+        "multimodal"
+      ],
+      "dependencies": [
+        "google-specialization.gemini-api",
+        "ai.multimodal"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/google-specialization/gemini-multimodal"
+    },
+    {
+      "name": "gemini-structured-output",
+      "version": "1.0.0",
+      "category": "google-specialization",
+      "domain": "output",
+      "description": "Use Gemini for structured JSON output with schemas.",
+      "capabilities": [
+        "gemini.structured"
+      ],
+      "triggers": [
+        "gemini structured output",
+        "json output"
+      ],
+      "tags": [
+        "gemini",
+        "json"
+      ],
+      "dependencies": [
+        "google-specialization.gemini-api"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/google-specialization/gemini-structured-output"
+    },
+    {
+      "name": "gemini-tool-calling",
+      "version": "1.0.0",
+      "category": "google-specialization",
+      "domain": "tools",
+      "description": "Use Gemini's function calling for agents.",
+      "capabilities": [
+        "gemini.tools"
+      ],
+      "triggers": [
+        "gemini tool calling",
+        "gemini function calling"
+      ],
+      "tags": [
+        "gemini",
+        "tools"
+      ],
+      "dependencies": [
+        "google-specialization.gemini-api",
+        "ai.tool-calling"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/google-specialization/gemini-tool-calling"
+    },
+    {
+      "name": "google-cloud",
+      "version": "1.0.0",
+      "category": "google-specialization",
+      "domain": "cloud",
+      "description": "Provision and operate workloads on Google Cloud.",
+      "capabilities": [
+        "gcp.use"
+      ],
+      "triggers": [
+        "google cloud",
+        "gcp"
+      ],
+      "tags": [
+        "gcp",
+        "cloud"
+      ],
+      "dependencies": [
+        "devops.gcp"
+      ],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/google-specialization/google-cloud"
+    },
+    {
+      "name": "vertex-ai",
+      "version": "1.0.0",
+      "category": "google-specialization",
+      "domain": "ai",
+      "description": "Use Vertex AI for model training, tuning, and serving.",
+      "capabilities": [
+        "vertex.use"
+      ],
+      "triggers": [
+        "vertex ai",
+        "model tuning"
+      ],
+      "tags": [
+        "vertex",
+        "gcp"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/google-specialization/vertex-ai"
+    },
+    {
+      "name": "ai-blueprints",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "ai",
+      "description": "Use NVIDIA AI Blueprints for reference AI applications.",
+      "capabilities": [
+        "blueprint.use"
+      ],
+      "triggers": [
+        "ai blueprint",
+        "nvidia blueprint"
+      ],
+      "tags": [
+        "blueprints",
+        "reference"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/ai-blueprints"
+    },
+    {
+      "name": "cuda",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "gpu",
+      "description": "Write and optimize CUDA kernels for NVIDIA GPUs.",
+      "capabilities": [
+        "cuda.write"
+      ],
+      "triggers": [
+        "cuda kernel",
+        "gpu programming"
+      ],
+      "tags": [
+        "cuda",
+        "gpu"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/cuda"
+    },
+    {
+      "name": "cuda-x",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "gpu",
+      "description": "Use NVIDIA CUDA-X libraries (cuBLAS, cuDNN, cuFFT, etc.).",
+      "capabilities": [
+        "cudax.use"
+      ],
+      "triggers": [
+        "cudnn",
+        "cublas",
+        "cuda-x"
+      ],
+      "tags": [
+        "cuda-x",
+        "libraries"
+      ],
+      "dependencies": [
+        "nvidia-specialization.cuda"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/cuda-x"
+    },
+    {
+      "name": "gpu-optimization",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "performance",
+      "description": "Optimize workloads for NVIDIA GPUs.",
+      "capabilities": [
+        "gpu.optimize"
+      ],
+      "triggers": [
+        "gpu optimization",
+        "optimize gpu"
+      ],
+      "tags": [
+        "gpu",
+        "optimization"
+      ],
+      "dependencies": [
+        "nvidia-specialization.cuda"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/gpu-optimization"
+    },
+    {
+      "name": "inference-optimization",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "inference",
+      "description": "Optimize AI inference for latency and throughput.",
+      "capabilities": [
+        "inference.optimize"
+      ],
+      "triggers": [
+        "inference optimization",
+        "low latency inference"
+      ],
+      "tags": [
+        "inference",
+        "optimization"
+      ],
+      "dependencies": [
+        "nvidia-specialization.tensorrt",
+        "ai.inference"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/inference-optimization"
+    },
+    {
+      "name": "isaac",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "robotics",
+      "description": "Build robotics applications with NVIDIA Isaac.",
+      "capabilities": [
+        "isaac.use"
+      ],
+      "triggers": [
+        "isaac sim",
+        "robotics"
+      ],
+      "tags": [
+        "isaac",
+        "robotics"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/isaac"
+    },
+    {
+      "name": "jetson",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "edge",
+      "description": "Build edge AI applications on NVIDIA Jetson.",
+      "capabilities": [
+        "jetson.use"
+      ],
+      "triggers": [
+        "jetson app",
+        "edge ai"
+      ],
+      "tags": [
+        "jetson",
+        "edge"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/jetson"
+    },
+    {
+      "name": "nemo",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "training",
+      "description": "Build and train conversational AI models with NeMo.",
+      "capabilities": [
+        "nemo.use"
+      ],
+      "triggers": [
+        "nemo",
+        "conversational ai"
+      ],
+      "tags": [
+        "nemo",
+        "training"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/nemo"
+    },
+    {
+      "name": "nemo-agent-toolkit",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "agents",
+      "description": "Build agent workflows with the NeMo Agent Toolkit.",
+      "capabilities": [
+        "nemo.agent"
+      ],
+      "triggers": [
+        "nemo agent toolkit",
+        "agent workflow"
+      ],
+      "tags": [
+        "nemo",
+        "agents"
+      ],
+      "dependencies": [
+        "ai.agent-development"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/nemo-agent-toolkit"
+    },
+    {
+      "name": "nemo-retriever",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "rag",
+      "description": "Build enterprise retrieval pipelines with NeMo Retriever.",
+      "capabilities": [
+        "nemo.retrieve"
+      ],
+      "triggers": [
+        "nemo retriever",
+        "enterprise rag"
+      ],
+      "tags": [
+        "nemo-retriever",
+        "rag"
+      ],
+      "dependencies": [
+        "ai.rag"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/nemo-retriever"
+    },
+    {
+      "name": "nim",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "inference",
+      "description": "Serve models with NVIDIA NIM containers.",
+      "capabilities": [
+        "nim.use"
+      ],
+      "triggers": [
+        "nim",
+        "nvidia nim"
+      ],
+      "tags": [
+        "nim",
+        "serving"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "deployment"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/nim"
+    },
+    {
+      "name": "omniverse",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "3d",
+      "description": "Build 3D workflows and simulations with Omniverse.",
+      "capabilities": [
+        "omniverse.use"
+      ],
+      "triggers": [
+        "omniverse",
+        "3d simulation"
+      ],
+      "tags": [
+        "omniverse",
+        "3d"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/omniverse"
+    },
+    {
+      "name": "physical-ai",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "robotics",
+      "description": "Build AI for physical systems (robotics, industrial).",
+      "capabilities": [
+        "physical.ai"
+      ],
+      "triggers": [
+        "physical ai",
+        "robot learning"
+      ],
+      "tags": [
+        "physical-ai",
+        "robotics"
+      ],
+      "dependencies": [
+        "nvidia-specialization.isaac"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/physical-ai"
+    },
+    {
+      "name": "tensorrt",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "inference",
+      "description": "Optimize inference with TensorRT engines.",
+      "capabilities": [
+        "tensorrt.use"
+      ],
+      "triggers": [
+        "tensorrt engine",
+        "inference optimization"
+      ],
+      "tags": [
+        "tensorrt",
+        "inference"
+      ],
+      "dependencies": [],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/tensorrt"
+    },
+    {
+      "name": "tensorrt-llm",
+      "version": "1.0.0",
+      "category": "nvidia-specialization",
+      "domain": "inference",
+      "description": "Optimize LLM inference with TensorRT-LLM.",
+      "capabilities": [
+        "trtllm.use"
+      ],
+      "triggers": [
+        "tensorrt-llm",
+        "llm serving"
+      ],
+      "tags": [
+        "tensorrt-llm",
+        "llm"
+      ],
+      "dependencies": [
+        "nvidia-specialization.tensorrt"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/nvidia-specialization/tensorrt-llm"
+    },
+    {
+      "name": "codex-automation",
+      "version": "1.0.0",
+      "category": "openai-specialization",
+      "domain": "automation",
+      "description": "Automate software engineering tasks with Codex.",
+      "capabilities": [
+        "codex.automate"
+      ],
+      "triggers": [
+        "codex automation",
+        "automate with codex"
+      ],
+      "tags": [
+        "codex",
+        "automation"
+      ],
+      "dependencies": [
+        "openai-specialization.codex-coding"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/openai-specialization/codex-automation"
+    },
+    {
+      "name": "codex-coding",
+      "version": "1.0.0",
+      "category": "openai-specialization",
+      "domain": "coding",
+      "description": "Use Codex for software engineering with repository exploration.",
+      "capabilities": [
+        "codex.code"
+      ],
+      "triggers": [
+        "codex",
+        "codex coding"
+      ],
+      "tags": [
+        "codex",
+        "openai"
+      ],
+      "dependencies": [
+        "core.coding"
+      ],
+      "supported_agents": [
+        "coder"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/openai-specialization/codex-coding"
+    },
+    {
+      "name": "codex-debugging",
+      "version": "1.0.0",
+      "category": "openai-specialization",
+      "domain": "debugging",
+      "description": "Use Codex for systematic debugging and bisection.",
+      "capabilities": [
+        "codex.debug"
+      ],
+      "triggers": [
+        "codex debugging",
+        "codex debug"
+      ],
+      "tags": [
+        "codex",
+        "debugging"
+      ],
+      "dependencies": [
+        "core.debugging"
+      ],
+      "supported_agents": [
+        "debugger"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/openai-specialization/codex-debugging"
+    },
+    {
+      "name": "codex-docs",
+      "version": "1.0.0",
+      "category": "openai-specialization",
+      "domain": "docs",
+      "description": "Use Codex to generate and maintain documentation.",
+      "capabilities": [
+        "codex.docs"
+      ],
+      "triggers": [
+        "codex docs",
+        "generate docs"
+      ],
+      "tags": [
+        "codex",
+        "docs"
+      ],
+      "dependencies": [
+        "core.documentation"
+      ],
+      "supported_agents": [
+        "docs"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/openai-specialization/codex-docs"
+    },
+    {
+      "name": "codex-repo-exploration",
+      "version": "1.0.0",
+      "category": "openai-specialization",
+      "domain": "exploration",
+      "description": "Use Codex to explore and understand large repositories.",
+      "capabilities": [
+        "codex.explore"
+      ],
+      "triggers": [
+        "explore the repo",
+        "codex exploration"
+      ],
+      "tags": [
+        "codex",
+        "exploration"
+      ],
+      "dependencies": [
+        "openai-specialization.codex-coding"
+      ],
+      "supported_agents": [
+        "researcher"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/openai-specialization/codex-repo-exploration"
+    },
+    {
+      "name": "codex-review",
+      "version": "1.0.0",
+      "category": "openai-specialization",
+      "domain": "review",
+      "description": "Use Codex for code review.",
+      "capabilities": [
+        "codex.review"
+      ],
+      "triggers": [
+        "codex review",
+        "ai review"
+      ],
+      "tags": [
+        "codex",
+        "review"
+      ],
+      "dependencies": [
+        "core.code-review"
+      ],
+      "supported_agents": [
+        "reviewer"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/openai-specialization/codex-review"
+    },
+    {
+      "name": "codex-subagents",
+      "version": "1.0.0",
+      "category": "openai-specialization",
+      "domain": "agentic",
+      "description": "Use Codex subagents for parallel and delegated work.",
+      "capabilities": [
+        "codex.subagent"
+      ],
+      "triggers": [
+        "codex subagents",
+        "parallel codex"
+      ],
+      "tags": [
+        "codex",
+        "subagents"
+      ],
+      "dependencies": [
+        "ai.multi-agent"
+      ],
+      "supported_agents": [
+        "planner"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/openai-specialization/codex-subagents"
+    },
+    {
+      "name": "codex-testing",
+      "version": "1.0.0",
+      "category": "openai-specialization",
+      "domain": "testing",
+      "description": "Use Codex to author and run tests.",
+      "capabilities": [
+        "codex.test"
+      ],
+      "triggers": [
+        "codex tests",
+        "write tests with codex"
+      ],
+      "tags": [
+        "codex",
+        "testing"
+      ],
+      "dependencies": [
+        "core.testing"
+      ],
+      "supported_agents": [
+        "tester"
+      ],
+      "supported_models": [
+        "any"
+      ],
+      "license": "MIT",
+      "security_status": "scanned",
+      "status": "published",
+      "path": "skills/openai-specialization/codex-testing"
+    }
+  ]
+}

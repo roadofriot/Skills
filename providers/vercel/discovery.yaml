@@ -1,0 +1,20 @@
+# Source discovery rules for Vercel.
+repositories:
+  - url: https://github.com/vercel
+    branch: main
+    paths:
+      - 'skills/*'
+      - 'docs/agent-skills/*'
+    trusted: true
+documentation:
+  - url: https://vercel.com/docs
+    crawl_depth: 2
+    trusted: true
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "vercel-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

@@ -1,0 +1,20 @@
+# Source discovery rules for Kubernetes.
+repositories:
+  - url: https://github.com/kubernetes
+    branch: main
+    paths:
+      - 'skills/*'
+      - 'docs/agent-skills/*'
+    trusted: true
+documentation:
+  - url: https://kubernetes.io/docs
+    crawl_depth: 2
+    trusted: true
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "kubernetes-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

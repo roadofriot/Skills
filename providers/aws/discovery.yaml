@@ -1,0 +1,20 @@
+# Source discovery rules for AWS.
+repositories:
+  - url: https://github.com/aws
+    branch: main
+    paths:
+      - 'skills/*'
+      - 'docs/agent-skills/*'
+    trusted: true
+documentation:
+  - url: https://aws.amazon.com/docs
+    crawl_depth: 2
+    trusted: true
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "aws-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

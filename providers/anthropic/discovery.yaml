@@ -1,0 +1,20 @@
+# Source discovery rules for Anthropic.
+repositories:
+  - url: https://github.com/anthropics
+    branch: main
+    paths:
+      - 'skills/*'
+      - 'docs/agent-skills/*'
+    trusted: true
+documentation:
+  - url: https://docs.anthropic.com
+    crawl_depth: 2
+    trusted: true
+skill_files:
+  - "SKILL.md"
+  - "skill.md"
+  - ".skill.md"
+  - "anthropic-skill.yaml"
+update_detection:
+  method: git-ls-remote
+  record: commit-sha

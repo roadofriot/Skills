@@ -1,0 +1,17 @@
+# Providers enabled for discovery. Mirror config/providers.yaml.
+enabled:
+  - anthropic
+  - openai
+  - nvidia
+  - google
+  - github
+  - vercel
+  - cloudflare
+  - supabase
+  - docker
+  - kubernetes
+  - terraform
+  - huggingface
+  - ollama
+opt_in:
+  - community
